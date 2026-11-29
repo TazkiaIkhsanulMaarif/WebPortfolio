@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tazkia.Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio Data Analyst: dashboard interaktif, analisis SQL & Python, dan visualisasi data."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader-bars">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="nav" id="nav">
+      <a href="#home" class="logo">
+        <span class="logo-dot"></span>
+        <span>NA<span class="accent">.data</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#dashboard">Dashboards</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="btn btn-sm">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-blob" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">
+          <span class="pulse"></span> Open to opportunities
+        </p>
+        <h1 class="reveal">
+          Hello, I'm <span class="hl">Moh. Tazkia Ikhsanul Ma'arif</span><br />
+          <span class="typed-wrap"
+            ><span id="typed"></span><span class="caret">|</span></span
+          >
+        </h1>
+        <p class="hero-sub reveal">
+          Analyst with an Informatics Engineering degree and Google, Meta and
+          IBM certifications, turning data into decisions across any domain.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#dashboard" class="btn btn-ghost">Explore Dashboards →</a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div>
+            <strong data-count="25" data-suffix="+">0</strong>
+            <span>Projects</span>
+          </div>
+
+          <div>
+            <strong data-count="12" data-suffix="">0</strong>
+            <span>Dashboards</span>
+          </div>
+
+          <div>
+            <strong data-count="1" data-suffix=" yr">0</strong>
+            <span>Experience</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-illu reveal" aria-hidden="true">
+        <svg viewBox="40 40 600 360" xmlns="http://www.w3.org/2000/svg">
+          <g class="layer" data-depth="10">
+            <circle cx="560" cy="80" r="70" fill="#DCFCE7" />
+          </g>
+          <g class="layer" data-depth="18">
+            <circle
+              cx="110"
+              cy="350"
+              r="44"
+              fill="none"
+              stroke="#1F2937"
+              stroke-width="0.8"
+              stroke-dasharray="3 5"
+            />
+            <g fill="#1F2937" opacity="0.18">
+              <circle cx="60" cy="60" r="2" />
+              <circle cx="76" cy="60" r="2" />
+              <circle cx="92" cy="60" r="2" />
+              <circle cx="60" cy="76" r="2" />
+              <circle cx="76" cy="76" r="2" />
+              <circle cx="92" cy="76" r="2" />
+              <circle cx="60" cy="92" r="2" />
+              <circle cx="76" cy="92" r="2" />
+              <circle cx="92" cy="92" r="2" />
+            </g>
+          </g>
+          <g class="layer" data-depth="26">
+            <rect
+              x="200"
+              y="96"
+              width="280"
+              height="190"
+              rx="12"
+              fill="#FFFFFF"
+              stroke="#1F2937"
+              stroke-width="1"
+            />
+            <circle cx="218" cy="114" r="3.5" fill="#1F2937" opacity="0.25" />
+            <circle cx="230" cy="114" r="3.5" fill="#1F2937" opacity="0.25" />
+            <circle cx="242" cy="114" r="3.5" fill="#1F2937" opacity="0.25" />
+            <line
+              x1="200"
+              y1="128"
+              x2="480"
+              y2="128"
+              stroke="#1F2937"
+              stroke-width="0.5"
+              opacity="0.3"
+            />
+            <g stroke="#1F2937" stroke-width="0.5" opacity="0.12">
+              <line x1="224" y1="170" x2="456" y2="170" />
+              <line x1="224" y1="210" x2="456" y2="210" />
+              <line x1="224" y1="250" x2="456" y2="250" />
+            </g>
+            <path
+              class="illu-area"
+              d="M224 248 L262 228 L300 236 L338 196 L376 206 L414 166 L456 150 L456 262 L224 262 Z"
+              fill="#DCFCE7"
+            />
+            <path
+              class="illu-line"
+              d="M224 248 L262 228 L300 236 L338 196 L376 206 L414 166 L456 150"
+              fill="none"
+              stroke="#22C55E"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle class="illu-dot" cx="456" cy="150" r="5" fill="#22C55E" />
+            <rect
+              x="320"
+              y="286"
+              width="40"
+              height="22"
+              fill="#1F2937"
+              opacity="0.85"
+            />
+            <rect
+              x="286"
+              y="308"
+              width="108"
+              height="6"
+              rx="3"
+              fill="#1F2937"
+              opacity="0.85"
+            />
+          </g>
+          <g class="layer" data-depth="46">
+            <g class="float-a">
+              <rect
+                x="80"
+                y="130"
+                width="140"
+                height="78"
+                rx="10"
+                fill="#FFFFFF"
+                stroke="#1F2937"
+                stroke-width="0.8"
+              />
+              <text x="96" y="156" font-size="12" fill="#6B7280">Revenue</text>
+              <text
+                x="96"
+                y="182"
+                font-size="20"
+                font-weight="700"
+                fill="#1F2937"
+              >
+                Rp 14,6 M
+              </text>
+              <text
+                x="96"
+                y="198"
+                font-size="12"
+                font-weight="600"
+                fill="#15803D"
+              >
+                +14,5%
+              </text>
+            </g>
+            <g class="float-b">
+              <rect
+                x="456"
+                y="190"
+                width="140"
+                height="120"
+                rx="10"
+                fill="#FFFFFF"
+                stroke="#1F2937"
+                stroke-width="0.8"
+              />
+              <circle
+                cx="526"
+                cy="250"
+                r="34"
+                fill="none"
+                stroke="#DCFCE7"
+                stroke-width="12"
+              />
+              <circle
+                cx="526"
+                cy="250"
+                r="34"
+                fill="none"
+                stroke="#4ADE80"
+                stroke-width="12"
+                stroke-dasharray="140 214"
+                transform="rotate(-90 526 250)"
+              />
+              <circle
+                cx="526"
+                cy="250"
+                r="34"
+                fill="none"
+                stroke="#15803D"
+                stroke-width="12"
+                stroke-dasharray="40 214"
+                stroke-dashoffset="-140"
+                transform="rotate(-90 526 250)"
+              />
+            </g>
+            <g class="float-b">
+              <rect
+                x="150"
+                y="300"
+                width="130"
+                height="80"
+                rx="10"
+                fill="#FFFFFF"
+                stroke="#1F2937"
+                stroke-width="0.8"
+              />
+              <rect
+                class="ib"
+                x="168"
+                y="346"
+                width="14"
+                height="20"
+                rx="2"
+                fill="#1F2937"
+                opacity="0.2"
+              />
+              <rect
+                class="ib"
+                x="190"
+                y="332"
+                width="14"
+                height="34"
+                rx="2"
+                fill="#1F2937"
+                opacity="0.2"
+              />
+              <rect
+                class="ib"
+                x="212"
+                y="322"
+                width="14"
+                height="44"
+                rx="2"
+                fill="#4ADE80"
+              />
+              <rect
+                class="ib"
+                x="234"
+                y="338"
+                width="14"
+                height="28"
+                rx="2"
+                fill="#1F2937"
+                opacity="0.2"
+              />
+              <rect
+                class="ib"
+                x="256"
+                y="328"
+                width="14"
+                height="38"
+                rx="2"
+                fill="#1F2937"
+                opacity="0.2"
+              />
+            </g>
+            <g class="float-a">
+              <rect
+                x="430"
+                y="330"
+                width="150"
+                height="40"
+                rx="20"
+                fill="#1F2937"
+              />
+              <circle cx="452" cy="350" r="5" fill="#4ADE80" />
+              <text x="466" y="354" font-size="12" fill="#F6F5F1">
+                Insight discovered
+              </text>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"
+        ><span></span
+      ></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>SQL</span>
+        <span>Python</span>
+        <span>R</span>
+        <span>Excel</span>
+        <span>Power BI</span>
+        <span>DAX</span>
+        <span>Power Query</span>
+        <span>Tableau</span>
+        <span>Looker Studio</span>
+        <span>Microsoft Fabric</span>
+        <span>PostgreSQL</span>
+        <span>Snowflake</span>
+        <span>BigQuery</span>
+        <span>Redshift</span>
+        <span>Apache Airflow</span>
+        <span>ETL / ELT</span>
+        <span>Data Warehousing</span>
+        <span>Statistical Analysis</span>
+        <span>Forecasting</span>
+        <span>Data Validation</span>
+
+        <span>SQL</span>
+        <span>Python</span>
+        <span>R</span>
+        <span>Excel</span>
+        <span>Power BI</span>
+        <span>DAX</span>
+        <span>Power Query</span>
+        <span>Tableau</span>
+        <span>Looker Studio</span>
+        <span>Microsoft Fabric</span>
+        <span>PostgreSQL</span>
+        <span>Snowflake</span>
+        <span>BigQuery</span>
+        <span>Redshift</span>
+        <span>Apache Airflow</span>
+        <span>ETL / ELT</span>
+        <span>Data Warehousing</span>
+        <span>Statistical Analysis</span>
+        <span>Forecasting</span>
+        <span>Data Validation</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <span
+        class="deco deco-circle"
+        data-speed="0.22"
+        aria-hidden="true"
+      ></span>
+      <span class="deco deco-dots" data-speed="-0.12" aria-hidden="true"></span>
+      <div class="section-head reveal">
+        <span class="tag">01 — About</span>
+        <h2>An analyst who lets the data tell the story</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I am an <strong>analyst</strong> with a degree in Informatics
+            Engineering and certifications from Google, Meta, and IBM. Whatever
+            the domain, from sales and operations to credit and risk, I use
+            <strong>SQL, Python, Excel, and Power BI</strong> to turn messy data
+            into clear analysis, reliable forecasts, and recommendations that
+            drive decisions.
+          </p>
+
+          <p>
+            My end-to-end projects span multi-country FMCG sales, regional
+            inflation, credit risk, and retail data warehousing. The most
+            ambitious,
+            <strong>NusaOps</strong>, simulates a bank's operations by linking
+            real KPIs to machine learning models, decision rules, and a live 3D
+            simulation. Along the way, my background in software testing keeps
+            every detail in check.
+          </p>
+          <div class="process">
+            <div class="step"><span>1</span>Descriptive</div>
+            <div class="step"><span>2</span>Diagnostic</div>
+            <div class="step"><span>3</span>Predictive</div>
+            <div class="step"><span>4</span>Prescriptive</div>
+          </div>
+        </div>
+        <div class="about-card reveal tilt">
+          <div class="avatar">TM</div>
+          <h3>Moh. Tazkia Ikhsanul Ma'arif</h3>
+          <p class="muted">
+            Analyst · Data, Business & Risk · East Java, Indonesia
+          </p>
+          <ul class="facts">
+            <li><span>Focus</span>Data Analytics</li>
+            <li><span>Education</span>Informatics Engineering</li>
+            <li><span>Certifications</span>Google, Meta, IBM</li>
+            <li><span>Languages</span>Indonesian, English</li>
+          </ul>
+          <a href="#" class="btn btn-ghost btn-block">Download CV</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <span class="tag">02 — Skills</span>
+        <h2>The toolkit behind every insight</h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- DATA ANALYSIS -->
+        <div class="skill-group reveal">
+          <h3>Data Analysis</h3>
+
+          <div class="skill">
+            <div class="skill-top"><span>SQL</span><em>90%</em></div>
+            <div class="bar"><i data-w="90"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Python (Pandas, NumPy)</span><em>80%</em>
+            </div>
+            <div class="bar"><i data-w="80"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Excel & Google Sheets</span><em>88%</em>
+            </div>
+            <div class="bar"><i data-w="88"></i></div>
+          </div>
+        </div>
+
+        <!-- BI & VISUALIZATION -->
+        <div class="skill-group reveal">
+          <h3>BI & Visualization</h3>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Power BI (DAX, Power Query)</span><em>85%</em>
+            </div>
+            <div class="bar"><i data-w="85"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top"><span>Tableau</span><em>80%</em></div>
+            <div class="bar"><i data-w="80"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top"><span>Looker Studio</span><em>75%</em></div>
+            <div class="bar"><i data-w="75"></i></div>
+          </div>
+        </div>
+
+        <!-- DATABASE & DATA ENGINEERING -->
+        <div class="skill-group reveal">
+          <h3>Database & Engineering</h3>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>PostgreSQL & Snowflake</span><em>82%</em>
+            </div>
+            <div class="bar"><i data-w="82"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>BigQuery & Redshift</span><em>75%</em>
+            </div>
+            <div class="bar"><i data-w="75"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>ETL, Airflow & Data Warehousing</span><em>75%</em>
+            </div>
+            <div class="bar"><i data-w="75"></i></div>
+          </div>
+        </div>
+
+        <!-- ANALYTICS -->
+        <div class="skill-group reveal">
+          <h3>Analytics & Methods</h3>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Statistical Analysis & Hypothesis Testing</span><em>80%</em>
+            </div>
+            <div class="bar"><i data-w="80"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Forecasting & Trend Analysis</span><em>75%</em>
+            </div>
+            <div class="bar"><i data-w="75"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Data Cleaning & Validation</span><em>88%</em>
+            </div>
+            <div class="bar"><i data-w="88"></i></div>
+          </div>
+        </div>
+
+        <!-- MACHINE LEARNING & RISK MODELING (NEW) -->
+        <div class="skill-group reveal">
+          <h3>Machine Learning & Risk Modeling</h3>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Scikit-learn (Gradient Boosting)</span><em>78%</em>
+            </div>
+            <div class="bar"><i data-w="78"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Credit Scoring & PD Modeling</span><em>78%</em>
+            </div>
+            <div class="bar"><i data-w="78"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Model Validation, Calibration & Fairness</span><em>75%</em>
+            </div>
+            <div class="bar"><i data-w="75"></i></div>
+          </div>
+        </div>
+
+        <!-- DOMAIN & BUSINESS (NEW) -->
+        <div class="skill-group reveal">
+          <h3>Domain & Business</h3>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Banking & Financial KPIs</span><em>80%</em>
+            </div>
+            <div class="bar"><i data-w="80"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Fraud, Churn & Cross-sell Analytics</span><em>78%</em>
+            </div>
+            <div class="bar"><i data-w="78"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-top">
+              <span>Data Storytelling & Stakeholder Reporting</span><em>85%</em>
+            </div>
+            <div class="bar"><i data-w="85"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bigtext" aria-hidden="true">
+      <span data-speed="-0.35" data-axis="x">
+        Data <em>→</em> <b>Insight</b> <em>→</em> Action <em>→</em> Data
+        <em>→</em> <b>Insight</b>
+      </span>
+    </div>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <span class="deco deco-ring" data-speed="0.18" aria-hidden="true"></span>
+      <div class="section-head reveal">
+        <span class="tag">03 — Projects</span>
+        <h2>Selected work</h2>
+        <p class="muted">
+          Click any card to explore the project's summary, key insights, and
+          links.
+        </p>
+      </div>
+      <div class="filters reveal" id="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="dashboard">Web Dashboards</button>
+        <button class="chip" data-filter="bi">Power BI / Tableau</button>
+        <button class="chip" data-filter="python">Python</button>
+        <button class="chip" data-filter="ml">Machine Learning</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid"></div>
+      <div class="more-wrap">
+        <button class="btn btn-ghost" id="moreBtn">View more projects</button>
+      </div>
+    </section>
+
+    <!-- LIVE DASHBOARD -->
+    <section class="section" id="dashboard">
+      <div class="section-head reveal">
+        <span class="tag">04 — Live Dashboard</span>
+        <h2>An interactive web dashboard in action</h2>
+        <p class="muted">
+          Built on simulated e-commerce sales data. Switch the region or time
+          period, and every chart updates instantly to match.
+        </p>
+      </div>
+      <div class="dash reveal">
+        <div class="dash-toolbar">
+          <div class="seg" id="regionSeg">
+            <button class="active" data-region="all">All</button>
+            <button data-region="jawa">Java</button>
+            <button data-region="sumatra">Sumatra</button>
+            <button data-region="kalimantan">Kalimantan</button>
+            <button data-region="sulawesi">Sulawesi</button>
+          </div>
+          <div class="seg" id="periodSeg">
+            <button data-period="6">6M</button>
+            <button class="active" data-period="12">12M</button>
+          </div>
+        </div>
+        <div class="kpis">
+          <div class="kpi">
+            <span>Total Revenue</span><strong id="kRev">–</strong
+            ><em id="kRevD" class="delta"></em>
+          </div>
+          <div class="kpi">
+            <span>Orders</span><strong id="kOrd">–</strong
+            ><em id="kOrdD" class="delta"></em>
+          </div>
+          <div class="kpi">
+            <span>Avg. Order Value</span><strong id="kAov">–</strong
+            ><em id="kAovD" class="delta"></em>
+          </div>
+          <div class="kpi">
+            <span>Conversion Rate</span><strong id="kCvr">–</strong
+            ><em id="kCvrD" class="delta"></em>
+          </div>
+        </div>
+        <div class="dash-grid">
+          <div class="panel panel-wide">
+            <div class="panel-head">
+              <h4>Monthly Revenue Trend</h4>
+              <span class="muted small">IDR million</span>
+            </div>
+            <div class="chart" id="lineChart"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h4>Revenue by Category</h4></div>
+            <div class="chart" id="donutChart"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <h4>Top Products</h4>
+              <span class="muted small">units sold</span>
+            </div>
+            <div class="hbars" id="barChart"></div>
+          </div>
+          <div class="panel panel-wide">
+            <div class="panel-head">
+              <h4>Order Activity (Day × Hour)</h4>
+            </div>
+            <div class="heatmap" id="heatmap"></div>
+          </div>
+        </div>
+        <div class="tooltip" id="tooltip"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <span
+        class="deco deco-circle deco-right"
+        data-speed="0.2"
+        aria-hidden="true"
+      ></span>
+      <div class="section-head reveal">
+        <span class="tag">05 — Experience</span>
+        <h2>The path so far</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <span class="tl-date">Nov 2026 — Present</span>
+          <h3>English Language Course · Titik Nol English</h3>
+          <p>
+            Undertaking an intensive IELTS preparation course to refine my
+            academic and professional English across all four skills, with a
+            particular focus on writing and speaking with the precision that
+            data-driven reporting demands.
+          </p>
+        </div>
+        <div class="tl-item reveal">
+          <span class="tl-date">Sep 2024 — Present</span>
+          <h3>Production Staff · Fried shallots wholesaler and Tempeh</h3>
+          <p>
+            Handled day-to-day production of fried shallots and tempeh for a
+            local food MSME, from preparing raw materials to quality checks and
+            packaging, gaining first-hand insight into how small businesses
+            manage output, consistency, and costs.
+          </p>
+        </div>
+        <div class="tl-item reveal">
+          <span class="tl-date">Feb 2026 — May 2026 · Bekasi</span>
+          <h3>
+            Game Programmer · PT Maulana International Technologies (Script
+            Smelter)
+          </h3>
+          <p>
+            Conducted structured functional, usability, and regression testing
+            to safeguard data consistency and system reliability. I developed
+            and maintained test cases, documented system behavior, and tracked
+            bugs through standardized workflows, then analyzed the results
+            alongside developers and designers to prioritize fixes and improve
+            usability.
+          </p>
+        </div>
+        <div class="tl-item reveal">
+          <span class="tl-date">Sep 2024 — Dec 2024 · Malang</span>
+          <h3>Laboratory Assistant · UIN Maulana Malik Ibrahim Malang</h3>
+          <p>
+            Guided students through practical programming and debugging
+            sessions, prepared course modules and sample projects, and
+            supervised lab sessions while evaluating student assignments and
+            projects.
+          </p>
+        </div>
+        <div class="tl-item reveal">
+          <span class="tl-date">Jul 2024 — Sep 2025 · Malang</span>
+          <h3>Game Development Intern · Khuga Labs Studio</h3>
+          <p>
+            Developed and optimized features and internal tools, including
+            third-party plugin integrations, to streamline the development
+            workflow. Through systematic debugging, level refinement, and
+            structured testing across multiple product features, I contributed
+            to a significant reduction in reported bugs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="bigtext bigtext-alt" aria-hidden="true">
+      <span data-speed="0.35" data-axis="x"
+        >Let's <b>work together</b> <em>✦</em> Let's
+        <b>build something meaningful</b> <em>✦</em> Let's
+        <b>work together</b></span
+      >
+    </div>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <span
+        class="deco deco-dots deco-right"
+        data-speed="-0.15"
+        aria-hidden="true"
+      ></span>
+      <div class="contact-box reveal">
+        <span class="tag">06 — Contact</span>
+        <h2>Have data with a story waiting to be told?</h2>
+        <p class="muted">
+          I'm open to full-time roles, freelance engagements, and project
+          collaborations, whether in data, business, or credit and risk
+          analysis. Let's turn your questions into answers.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:email@contoh.com" class="btn">email@contoh.com</a>
+          <a href="#" class="btn btn-ghost">LinkedIn</a>
+          <a href="#" class="btn btn-ghost">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        © <span id="year"></span> Moh. Tazkia Ikhsanul Ma'arif · Analyst
+        Portfolio
+      </p>
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close></div>
+      <div
+        class="modal-body"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="mTitle"
+      >
+        <button class="modal-close" data-close aria-label="Tutup">✕</button>
+        <div class="modal-hero" id="mHero"></div>
+        <div class="modal-content">
+          <div class="m-tags" id="mTags"></div>
+          <h3 id="mTitle"></h3>
+          <p id="mDesc" class="muted"></p>
+          <div class="m-metrics" id="mMetrics"></div>
+          <h4>Key insights</h4>
+          <ul id="mInsights" class="m-list"></ul>
+          <div class="m-actions" id="mActions"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
