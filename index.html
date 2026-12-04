@@ -31,10 +31,10 @@
       </a>
 
       <nav class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
+        <a href="#home">Work</a>
         <a href="#dashboard">Dashboards</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#contact" class="btn btn-sm">Contact</a>
       </nav>
@@ -44,46 +44,223 @@
       </button>
     </header>
 
-    <!-- HERO -->
-    <section class="hero" id="home">
+    <!-- HERO: project showcase (work-first) -->
+    <section class="hero work-hero" id="home">
       <div class="hero-blob" aria-hidden="true"></div>
-      <div class="hero-content">
-        <p class="eyebrow reveal">
-          <span class="pulse"></span> Open to opportunities
-        </p>
-        <h1 class="reveal">
-          Hello, I'm <span class="hl">Moh. Tazkia Ikhsanul Ma'arif</span><br />
-          <span class="typed-wrap"
-            ><span id="typed"></span><span class="caret">|</span></span
-          >
-        </h1>
-        <p class="hero-sub reveal">
-          Analyst with an Informatics Engineering degree and Google, Meta and
-          IBM certifications, turning data into decisions across any domain.
-        </p>
-        <div class="hero-cta reveal">
-          <a href="#projects" class="btn">View Projects</a>
-          <a href="#dashboard" class="btn btn-ghost">Explore Dashboards →</a>
+      <div class="intro">
+        <div class="intro-text">
+          <h1 class="reveal">Hello, I'm <span class="hl">Moh. Tazkia Ikhsanul Ma'arif</span></h1>
+          <p class="hero-sub reveal">
+            <span class="typed-wrap"><span id="typed"></span><span class="caret">|</span></span>
+            <span class="sub-rest">— turning data into decisions with SQL, Python &amp; dashboards.</span>
+          </p>
         </div>
-
-        <div class="hero-stats reveal">
-          <div>
-            <strong data-count="25" data-suffix="+">0</strong>
-            <span>Projects</span>
-          </div>
-
-          <div>
-            <strong data-count="12" data-suffix="">0</strong>
-            <span>Dashboards</span>
-          </div>
-
-          <div>
-            <strong data-count="1" data-suffix=" yr">0</strong>
-            <span>Experience</span>
-          </div>
+        <div class="intro-meta reveal">
+          <span class="eyebrow"><span class="pulse"></span> Open to opportunities</span>
+          <a href="#contact" class="btn btn-sm">Get in touch</a>
         </div>
       </div>
+      <div class="bento reveal" id="bento">
+        <article class="bento-main" id="bentoMain" tabindex="0" aria-label="Featured project"></article>
+        <div class="bento-side" id="bentoSide"></div>
+      </div>
+      <div class="bento-foot">
+        <div class="bento-dots" id="bentoDots"></div>
+        <span class="muted small bento-hint">Featured projects rotate automatically</span>
+        <span class="muted small bento-hint-mobile">Swipe to see more projects →</span>
+      </div>
+    </section>
 
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>SQL</span>
+        <span>Python</span>
+        <span>R</span>
+        <span>Excel</span>
+        <span>Power BI</span>
+        <span>DAX</span>
+        <span>Power Query</span>
+        <span>Tableau</span>
+        <span>Looker Studio</span>
+        <span>Microsoft Fabric</span>
+        <span>PostgreSQL</span>
+        <span>Snowflake</span>
+        <span>BigQuery</span>
+        <span>Redshift</span>
+        <span>Apache Airflow</span>
+        <span>ETL / ELT</span>
+        <span>Data Warehousing</span>
+        <span>Statistical Analysis</span>
+        <span>Forecasting</span>
+        <span>Data Validation</span>
+
+        <span>SQL</span>
+        <span>Python</span>
+        <span>R</span>
+        <span>Excel</span>
+        <span>Power BI</span>
+        <span>DAX</span>
+        <span>Power Query</span>
+        <span>Tableau</span>
+        <span>Looker Studio</span>
+        <span>Microsoft Fabric</span>
+        <span>PostgreSQL</span>
+        <span>Snowflake</span>
+        <span>BigQuery</span>
+        <span>Redshift</span>
+        <span>Apache Airflow</span>
+        <span>ETL / ELT</span>
+        <span>Data Warehousing</span>
+        <span>Statistical Analysis</span>
+        <span>Forecasting</span>
+        <span>Data Validation</span>
+      </div>
+    </div>
+
+    <!-- LIVE DASHBOARD -->
+    <section class="section" id="dashboard">
+      <div class="section-head reveal">
+        <span class="tag">01 — Live Dashboard</span>
+        <h2>An interactive web dashboard in action</h2>
+        <p class="muted">
+          Built on simulated e-commerce sales data. Switch the region or time
+          period, and every chart updates instantly to match.
+        </p>
+      </div>
+      <div class="dash reveal">
+        <div class="dash-toolbar">
+          <div class="seg" id="regionSeg">
+            <button class="active" data-region="all">All</button>
+            <button data-region="jawa">Java</button>
+            <button data-region="sumatra">Sumatra</button>
+            <button data-region="kalimantan">Kalimantan</button>
+            <button data-region="sulawesi">Sulawesi</button>
+          </div>
+          <div class="seg" id="periodSeg">
+            <button data-period="6">6M</button>
+            <button class="active" data-period="12">12M</button>
+          </div>
+        </div>
+        <div class="kpis">
+          <div class="kpi">
+            <span>Total Revenue</span><strong id="kRev">–</strong
+            ><em id="kRevD" class="delta"></em>
+          </div>
+          <div class="kpi">
+            <span>Orders</span><strong id="kOrd">–</strong
+            ><em id="kOrdD" class="delta"></em>
+          </div>
+          <div class="kpi">
+            <span>Avg. Order Value</span><strong id="kAov">–</strong
+            ><em id="kAovD" class="delta"></em>
+          </div>
+          <div class="kpi">
+            <span>Conversion Rate</span><strong id="kCvr">–</strong
+            ><em id="kCvrD" class="delta"></em>
+          </div>
+        </div>
+        <div class="dash-grid">
+          <div class="panel panel-wide">
+            <div class="panel-head">
+              <h4>Monthly Revenue Trend</h4>
+              <span class="muted small">IDR million</span>
+            </div>
+            <div class="chart" id="lineChart"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h4>Revenue by Category</h4></div>
+            <div class="chart" id="donutChart"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <h4>Top Products</h4>
+              <span class="muted small">units sold</span>
+            </div>
+            <div class="hbars" id="barChart"></div>
+          </div>
+          <div class="panel panel-wide">
+            <div class="panel-head">
+              <h4>Order Activity (Day × Hour)</h4>
+            </div>
+            <div class="heatmap" id="heatmap"></div>
+          </div>
+        </div>
+        <div class="tooltip" id="tooltip"></div>
+      </div>
+    </section>
+
+    <div class="bigtext" aria-hidden="true">
+      <span data-speed="-0.35" data-axis="x">
+        Data <em>→</em> <b>Insight</b> <em>→</em> Action <em>→</em> Data
+        <em>→</em> <b>Insight</b>
+      </span>
+    </div>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <span class="deco deco-ring" data-speed="0.18" aria-hidden="true"></span>
+      <div class="section-head reveal">
+        <span class="tag">02 — Projects</span>
+        <h2>All projects</h2>
+        <p class="muted">
+          Click any card to explore the project's summary, key insights, and
+          links.
+        </p>
+      </div>
+      <div class="filters reveal" id="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="dashboard">Web Dashboards</button>
+        <button class="chip" data-filter="bi">Power BI / Tableau</button>
+        <button class="chip" data-filter="python">Python</button>
+        <button class="chip" data-filter="ml">Machine Learning</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid"></div>
+      <div class="more-wrap">
+        <button class="btn btn-ghost" id="moreBtn">View more projects</button>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <span
+        class="deco deco-circle"
+        data-speed="0.22"
+        aria-hidden="true"
+      ></span>
+      <span class="deco deco-dots" data-speed="-0.12" aria-hidden="true"></span>
+      <div class="section-head reveal">
+        <span class="tag">03 — About</span>
+        <h2>An analyst who lets the data tell the story</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I am an <strong>analyst</strong> with a degree in Informatics
+            Engineering and certifications from Google, Meta, and IBM. Whatever
+            the domain, from sales and operations to credit and risk, I use
+            <strong>SQL, Python, Excel, and Power BI</strong> to turn messy data
+            into clear analysis, reliable forecasts, and recommendations that
+            drive decisions.
+          </p>
+
+          <p>
+            My end-to-end projects span multi-country FMCG sales, regional
+            inflation, credit risk, and retail data warehousing. The most
+            ambitious,
+            <strong>NusaOps</strong>, simulates a bank's operations by linking
+            real KPIs to machine learning models, decision rules, and a live 3D
+            simulation. Along the way, my background in software testing keeps
+            every detail in check.
+          </p>
+          <div class="process">
+            <div class="step"><span>1</span>Descriptive</div>
+            <div class="step"><span>2</span>Diagnostic</div>
+            <div class="step"><span>3</span>Predictive</div>
+            <div class="step"><span>4</span>Prescriptive</div>
+          </div>
+        </div>
+        <div class="about-side">
       <div class="hero-illu reveal" aria-hidden="true">
         <svg viewBox="40 40 600 360" xmlns="http://www.w3.org/2000/svg">
           <g class="layer" data-depth="10">
@@ -323,97 +500,6 @@
           </g>
         </svg>
       </div>
-      <a href="#about" class="scroll-hint" aria-label="Scroll down"
-        ><span></span
-      ></a>
-    </section>
-
-    <!-- MARQUEE -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>SQL</span>
-        <span>Python</span>
-        <span>R</span>
-        <span>Excel</span>
-        <span>Power BI</span>
-        <span>DAX</span>
-        <span>Power Query</span>
-        <span>Tableau</span>
-        <span>Looker Studio</span>
-        <span>Microsoft Fabric</span>
-        <span>PostgreSQL</span>
-        <span>Snowflake</span>
-        <span>BigQuery</span>
-        <span>Redshift</span>
-        <span>Apache Airflow</span>
-        <span>ETL / ELT</span>
-        <span>Data Warehousing</span>
-        <span>Statistical Analysis</span>
-        <span>Forecasting</span>
-        <span>Data Validation</span>
-
-        <span>SQL</span>
-        <span>Python</span>
-        <span>R</span>
-        <span>Excel</span>
-        <span>Power BI</span>
-        <span>DAX</span>
-        <span>Power Query</span>
-        <span>Tableau</span>
-        <span>Looker Studio</span>
-        <span>Microsoft Fabric</span>
-        <span>PostgreSQL</span>
-        <span>Snowflake</span>
-        <span>BigQuery</span>
-        <span>Redshift</span>
-        <span>Apache Airflow</span>
-        <span>ETL / ELT</span>
-        <span>Data Warehousing</span>
-        <span>Statistical Analysis</span>
-        <span>Forecasting</span>
-        <span>Data Validation</span>
-      </div>
-    </div>
-
-    <!-- ABOUT -->
-    <section class="section" id="about">
-      <span
-        class="deco deco-circle"
-        data-speed="0.22"
-        aria-hidden="true"
-      ></span>
-      <span class="deco deco-dots" data-speed="-0.12" aria-hidden="true"></span>
-      <div class="section-head reveal">
-        <span class="tag">01 — About</span>
-        <h2>An analyst who lets the data tell the story</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>
-            I am an <strong>analyst</strong> with a degree in Informatics
-            Engineering and certifications from Google, Meta, and IBM. Whatever
-            the domain, from sales and operations to credit and risk, I use
-            <strong>SQL, Python, Excel, and Power BI</strong> to turn messy data
-            into clear analysis, reliable forecasts, and recommendations that
-            drive decisions.
-          </p>
-
-          <p>
-            My end-to-end projects span multi-country FMCG sales, regional
-            inflation, credit risk, and retail data warehousing. The most
-            ambitious,
-            <strong>NusaOps</strong>, simulates a bank's operations by linking
-            real KPIs to machine learning models, decision rules, and a live 3D
-            simulation. Along the way, my background in software testing keeps
-            every detail in check.
-          </p>
-          <div class="process">
-            <div class="step"><span>1</span>Descriptive</div>
-            <div class="step"><span>2</span>Diagnostic</div>
-            <div class="step"><span>3</span>Predictive</div>
-            <div class="step"><span>4</span>Prescriptive</div>
-          </div>
-        </div>
         <div class="about-card reveal tilt">
           <div class="avatar">TM</div>
           <h3>Moh. Tazkia Ikhsanul Ma'arif</h3>
@@ -428,13 +514,14 @@
           </ul>
           <a href="#" class="btn btn-ghost btn-block">Download CV</a>
         </div>
+        </div>
       </div>
     </section>
 
     <!-- SKILLS -->
     <section class="section" id="skills">
       <div class="section-head reveal">
-        <span class="tag">02 — Skills</span>
+        <span class="tag">04 — Skills</span>
         <h2>The toolkit behind every insight</h2>
       </div>
 
@@ -591,109 +678,6 @@
       </div>
     </section>
 
-    <div class="bigtext" aria-hidden="true">
-      <span data-speed="-0.35" data-axis="x">
-        Data <em>→</em> <b>Insight</b> <em>→</em> Action <em>→</em> Data
-        <em>→</em> <b>Insight</b>
-      </span>
-    </div>
-
-    <!-- PROJECTS -->
-    <section class="section" id="projects">
-      <span class="deco deco-ring" data-speed="0.18" aria-hidden="true"></span>
-      <div class="section-head reveal">
-        <span class="tag">03 — Projects</span>
-        <h2>Selected work</h2>
-        <p class="muted">
-          Click any card to explore the project's summary, key insights, and
-          links.
-        </p>
-      </div>
-      <div class="filters reveal" id="filters">
-        <button class="chip active" data-filter="all">All</button>
-        <button class="chip" data-filter="dashboard">Web Dashboards</button>
-        <button class="chip" data-filter="bi">Power BI / Tableau</button>
-        <button class="chip" data-filter="python">Python</button>
-        <button class="chip" data-filter="ml">Machine Learning</button>
-      </div>
-      <div class="projects-grid" id="projectsGrid"></div>
-      <div class="more-wrap">
-        <button class="btn btn-ghost" id="moreBtn">View more projects</button>
-      </div>
-    </section>
-
-    <!-- LIVE DASHBOARD -->
-    <section class="section" id="dashboard">
-      <div class="section-head reveal">
-        <span class="tag">04 — Live Dashboard</span>
-        <h2>An interactive web dashboard in action</h2>
-        <p class="muted">
-          Built on simulated e-commerce sales data. Switch the region or time
-          period, and every chart updates instantly to match.
-        </p>
-      </div>
-      <div class="dash reveal">
-        <div class="dash-toolbar">
-          <div class="seg" id="regionSeg">
-            <button class="active" data-region="all">All</button>
-            <button data-region="jawa">Java</button>
-            <button data-region="sumatra">Sumatra</button>
-            <button data-region="kalimantan">Kalimantan</button>
-            <button data-region="sulawesi">Sulawesi</button>
-          </div>
-          <div class="seg" id="periodSeg">
-            <button data-period="6">6M</button>
-            <button class="active" data-period="12">12M</button>
-          </div>
-        </div>
-        <div class="kpis">
-          <div class="kpi">
-            <span>Total Revenue</span><strong id="kRev">–</strong
-            ><em id="kRevD" class="delta"></em>
-          </div>
-          <div class="kpi">
-            <span>Orders</span><strong id="kOrd">–</strong
-            ><em id="kOrdD" class="delta"></em>
-          </div>
-          <div class="kpi">
-            <span>Avg. Order Value</span><strong id="kAov">–</strong
-            ><em id="kAovD" class="delta"></em>
-          </div>
-          <div class="kpi">
-            <span>Conversion Rate</span><strong id="kCvr">–</strong
-            ><em id="kCvrD" class="delta"></em>
-          </div>
-        </div>
-        <div class="dash-grid">
-          <div class="panel panel-wide">
-            <div class="panel-head">
-              <h4>Monthly Revenue Trend</h4>
-              <span class="muted small">IDR million</span>
-            </div>
-            <div class="chart" id="lineChart"></div>
-          </div>
-          <div class="panel">
-            <div class="panel-head"><h4>Revenue by Category</h4></div>
-            <div class="chart" id="donutChart"></div>
-          </div>
-          <div class="panel">
-            <div class="panel-head">
-              <h4>Top Products</h4>
-              <span class="muted small">units sold</span>
-            </div>
-            <div class="hbars" id="barChart"></div>
-          </div>
-          <div class="panel panel-wide">
-            <div class="panel-head">
-              <h4>Order Activity (Day × Hour)</h4>
-            </div>
-            <div class="heatmap" id="heatmap"></div>
-          </div>
-        </div>
-        <div class="tooltip" id="tooltip"></div>
-      </div>
-    </section>
-
     <!-- EXPERIENCE -->
     <section class="section" id="experience">
       <span
@@ -814,6 +798,8 @@
       >
         <button class="modal-close" data-close aria-label="Tutup">✕</button>
         <div class="modal-hero" id="mHero"></div>
+        <p class="m-caption" id="mCaption"></p>
+        <div class="m-gallery" id="mGallery"></div>
         <div class="modal-content">
           <div class="m-tags" id="mTags"></div>
           <h3 id="mTitle"></h3>
