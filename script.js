@@ -6,12 +6,21 @@
 const PROJECTS = [
   {
     title: "NusaOps — Banking Operations Simulation",
+    featured: 1, // tampil di etalase atas (urutan 1, 2, 3)
     desc: "A strategy-game-inspired banking operations simulation that integrates publicly available financial KPIs, regional analytics, machine learning models, and operational scenarios into an interactive visualization environment featuring an Indonesian choropleth map and a 3D subdistrict-level world.",
     cats: ["dashboard", "python", "ml"],
     badge: "Interactive Analytics",
     live: true,
     chart: "area",
     video: "videos/nusaops-demo.mp4",
+    cover: "assets/projects/nusaops/poster.webp",
+    gallery: [
+      ["assets/projects/nusaops/dash.webp", "Executive summary — national KPI choropleth of Indonesia"],
+      ["assets/projects/nusaops/world.webp", "3D subdistrict world — BRI Unit & queue simulation"],
+      ["assets/projects/nusaops/market.webp", "Pasar Kepanjen — agent & merchant transactions"],
+      ["assets/projects/nusaops/street.webp", "Mantri credit process — guided 60-second tour"],
+      ["assets/projects/nusaops/intro.webp", "Cinematic intro — from national map to Kec. Kepanjen"],
+    ],
     tools: [
       "React",
       "TypeScript",
@@ -32,8 +41,9 @@ const PROJECTS = [
       "Developed as an independent portfolio project with no affiliation with BRI, the simulation incorporates publicly available financial indicators from BRI and BPS, while customer and transaction records are synthetically generated and predictive models are trained using publicly available datasets.",
     ],
     links: [
-      ["Project Overview", "#"],
-      ["Video Demo (Coming Soon)", "#"],
+      ["Live Demo", "https://nusaops.vercel.app/"],
+      ["Case Study", "https://nusaops.vercel.app/studi-kasus"],
+      ["Video Demo", "videos/nusaops-demo.mp4"],
     ],
   },
   {
@@ -42,6 +52,12 @@ const PROJECTS = [
     cats: ["bi"],
     badge: "Power BI",
     chart: "bars",
+    cover: "assets/projects/fmcg/dash1.webp",
+    gallery: [
+      ["assets/projects/fmcg/dash1.webp", "Power BI — Sales & Seasonal Performance"],
+      ["assets/projects/fmcg/dash2.webp", "Power BI — Pricing & Category Snapshot"],
+      ["assets/projects/fmcg/dash3.webp", "Power BI — Supply Chain & Risk Analysis"],
+    ],
     tools: [
       "Power BI",
       "Power Query",
@@ -71,6 +87,10 @@ const PROJECTS = [
         "https://drive.google.com/file/d/1JdOzYIAnLRXpNYDSd2nO24nf3RByvLzh/view?usp=sharing",
       ],
       [
+        "Excel Workbook",
+        "https://docs.google.com/spreadsheets/d/1QSlZr4LgK8pi9prHXI1oLI2Vf8y8-bmE/edit?usp=sharing",
+      ],
+      [
         "Dataset",
         "https://www.kaggle.com/datasets/robertocarlost/fmcg-multi-country-sales-dataset",
       ],
@@ -78,10 +98,20 @@ const PROJECTS = [
   },
   {
     title: "Retail Data Warehouse & Sales Forecasting",
+    featured: 2, // tampil di etalase atas (urutan 1, 2, 3)
     desc: "An end-to-end retail data engineering and analytics pipeline in which a Snowflake-based data warehouse is developed, ETL workflows are orchestrated using Apache Airflow, store-level sales drivers are investigated, and a machine learning model is implemented to forecast demand over a 14-day horizon.",
     cats: ["bi", "python", "ml"],
     badge: "Data Engineering & Analytics",
     chart: "line",
+    cover: "assets/projects/retail/collage.webp",
+    gallery: [
+      ["assets/projects/retail/v7.webp", "Tableau — store KPI summary"],
+      ["assets/projects/retail/v4.webp", "Monthly sales trend"],
+      ["assets/projects/retail/v5.webp", "Sales peak on Mondays — weekday × month heatmap"],
+      ["assets/projects/retail/v1.webp", "What assortment drives sales?"],
+      ["assets/projects/retail/v6.webp", "Sales vs competitor distance"],
+      ["assets/projects/retail/v2.webp", "Sales variability by store type"],
+    ],
     tools: [
       "Python",
       "SQL",
@@ -107,6 +137,14 @@ const PROJECTS = [
         "https://github.com/TazkiaIkhsanulMaarif/Retail-Sales-Forecasting-Rossman-Store/tree/main",
       ],
       [
+        "Airflow DAGs",
+        "https://github.com/TazkiaIkhsanulMaarif/Retail-Sales-Forecasting-Rossman-Store/tree/main/dags",
+      ],
+      [
+        "Notebooks",
+        "https://github.com/TazkiaIkhsanulMaarif/Retail-Sales-Forecasting-Rossman-Store/tree/main/notebooks",
+      ],
+      [
         "Case Study",
         "https://drive.google.com/file/d/1OWzrj9y55P5Iih_-2_oz5ktzTWJ73Gzf/view?usp=drive_link",
       ],
@@ -119,6 +157,15 @@ const PROJECTS = [
     cats: ["bi", "python"],
     badge: "Power BI",
     chart: "area",
+    cover: "assets/projects/cyclistic/collage.webp",
+    gallery: [
+      ["assets/projects/cyclistic/v1.webp", "When are riders most active throughout the day?"],
+      ["assets/projects/cyclistic/v2.webp", "Who rides longer — casual riders vs members"],
+      ["assets/projects/cyclistic/v3.webp", "Bike type preference by rider type"],
+      ["assets/projects/cyclistic/v4.webp", "Seasonal ride trend by month"],
+      ["assets/projects/cyclistic/v5.webp", "Casual vs member behavior summary"],
+      ["assets/projects/cyclistic/dash.webp", "Power BI report cover"],
+    ],
     tools: ["Python", "SQL", "BigQuery", "Power BI", "DAX"],
     metrics: [
       ["5.6 Million", "Trips Analyzed"],
@@ -140,15 +187,29 @@ const PROJECTS = [
         "Case Study",
         "https://drive.google.com/file/d/1NGzT_m9FjE2Mxp7oCho6dWnC_3flI47b/view?usp=drive_link",
       ],
+      [
+        "Kaggle Notebook",
+        "https://www.kaggle.com/code/tazkiaikshanul/cyclistic-bike-share-analysis-2021",
+      ],
       ["Dataset", "https://divvy-tripdata.s3.amazonaws.com/index.html"],
     ],
   },
   {
     title: "Macroeconomic & Inflation Analysis",
+    featured: 3, // tampil di etalase atas (urutan 1, 2, 3)
     desc: "A macroeconomic analytics project that integrates regional banking indicators, including third-party funds (DPK), total credit, and MSME lending, with Consumer Price Index (CPI) data to investigate economic trends, seasonal patterns, regional variations, and potential relationships between financial and macroeconomic indicators.",
     cats: ["python"],
     badge: "Economic Analytics",
     chart: "line",
+    cover: "assets/projects/macro/c138.webp",
+    gallery: [
+      ["assets/projects/macro/c138.webp", "Indexed DPK trend — Sumatra provinces (2020 = 100)"],
+      ["assets/projects/macro/c112.webp", "DPK year-over-year growth by province — Sumatra"],
+      ["assets/projects/macro/c145.webp", "Surabaya CPI decomposition — trend, seasonal, residual"],
+      ["assets/projects/macro/forecast.webp", "Surabaya CPI — 12-month Holt-Winters forecast"],
+      ["assets/projects/macro/c188.webp", "CPI across Java cities (July 2026)"],
+      ["assets/projects/macro/c183.webp", "DPK vs average inflation by province and year"],
+    ],
     tools: ["Python", "Excel", "Spreadsheet", "Time Series Analysis"],
     metrics: [
       ["16", "Provinces"],
@@ -178,6 +239,11 @@ const PROJECTS = [
     cats: ["bi", "dashboard"],
     badge: "Excel Analytics",
     chart: "heat",
+    cover: "assets/projects/bellabeat/cover.webp",
+    gallery: [
+      ["assets/projects/bellabeat/dash.webp", "Excel dashboard — daily activity & sleep summary"],
+      ["assets/projects/bellabeat/x.webp", "Bellabeat Leaf — the product behind the analysis"],
+    ],
     tools: ["Excel", "Spreadsheet", "Data Cleaning", "Descriptive Statistics"],
     metrics: [
       ["33", "Users Analyzed"],
@@ -198,6 +264,10 @@ const PROJECTS = [
       [
         "Case Study",
         "https://drive.google.com/file/d/1V3SDVTG4xwUdtZvpch2ky7sP4_qprNxZ/view?usp=sharing",
+      ],
+      [
+        "Excel Files",
+        "https://drive.google.com/drive/folders/1YZViib7KXtX9twbR_i_GMAr-b6stCdEd?usp=sharing",
       ],
       ["Dataset", "https://www.kaggle.com/datasets/arashnic/fitbit"],
     ],
@@ -413,11 +483,17 @@ function thumbSVG(type, seed) {
 }
 
 /* ---------- Render project ---------- */
+// Gambar cover project (dari folder assets/). Kalau belum ada, pakai grafik SVG.
+const coverHTML = (p, i) =>
+  p.cover
+    ? `<img class="p-img" src="${p.cover}" alt="${p.title}" loading="lazy" decoding="async">`
+    : thumbSVG(p.chart, i * 97 + 13);
+
 const grid = $("#projectsGrid");
 grid.innerHTML = PROJECTS.map(
   (p, i) => `
   <article class="project reveal" data-cats="${p.cats.join(" ")}" data-i="${i}" tabindex="0" style="transition-delay:${(i % 3) * 0.08}s">
-    <div class="p-thumb">${thumbSVG(p.chart, i * 97 + 13)}${p.video ? `<video class="p-video" muted loop playsinline preload="none" data-src="${p.video}"></video><span class="p-play">▶ Video</span>` : ""}<span class="p-badge">${p.badge}</span>${p.live ? '<span class="p-live">LIVE</span>' : ""}</div>
+    <div class="p-thumb">${coverHTML(p, i)}${p.video ? `<video class="p-video" muted loop playsinline preload="none" data-src="${p.video}"></video><span class="p-play">▶ Video</span>` : ""}${p.gallery?.length ? `<span class="p-count">${p.gallery.length} visuals</span>` : ""}<span class="p-badge">${p.featured ? "★ " : ""}${p.badge}</span>${p.live ? '<span class="p-live">LIVE</span>' : ""}</div>
     <div class="p-body">
       <h3>${p.title}</h3>
       <p>${p.desc}</p>
@@ -505,13 +581,114 @@ moreBtn.addEventListener("click", () => {
 });
 applyView(false);
 
+/* ---------- Etalase project di hero (work-first) ---------- */
+const FEATURED = PROJECTS.map((p, i) => ({ p, i }))
+  .filter((x) => x.p.featured)
+  .sort((a, b) => a.p.featured - b.p.featured);
+const OTHERS = PROJECTS.map((p, i) => ({ p, i })).filter((x) => !x.p.featured).slice(0, 3);
+const bentoMain = $("#bentoMain");
+const bentoDots = $("#bentoDots");
+let feat = 0;
+
+// Video ditumpuk di atas gambar grafik; baru terlihat setelah benar-benar diputar,
+// jadi kalau file video belum ada, gambar grafik tetap tampil.
+const mediaHTML = (p, i, auto) =>
+  coverHTML(p, i) +
+  (p.video
+    ? `<video class="p-video" muted loop playsinline ${auto ? `autoplay src="${p.video}"` : `preload="none" data-src="${p.video}"`} onplaying="this.closest('.bento-main,.tile,.project')?.classList.add('playing')"></video>`
+    : "");
+
+function renderFeatured(k) {
+  if (!FEATURED.length) return;
+  feat = (k + FEATURED.length) % FEATURED.length;
+  const { p, i } = FEATURED[feat];
+  bentoMain.dataset.i = i;
+  bentoMain.classList.remove("playing");
+  const link = p.links.find(([, h]) => h && h !== "#");
+  bentoMain.innerHTML = `
+    <div class="bm-progress"><i></i></div>
+    <div class="bm-media bm-swap">${mediaHTML(p, i, true)}</div>
+    <div class="bm-info bm-swap">
+      <span class="bm-tag">★ Featured · ${p.badge}</span>
+      <h2>${p.title}</h2>
+      <p>${p.desc}</p>
+      <div class="bm-metrics">${p.metrics.map(([v, l]) => `<div><strong>${v}</strong><span>${l}</span></div>`).join("")}</div>
+      <div class="bm-actions">
+        <span class="btn btn-sm">View details</span>
+        ${link ? `<a class="btn btn-sm btn-ghost" href="${link[1]}" target="_blank" rel="noopener" data-stop>${link[0]}</a>` : ""}
+      </div>
+    </div>`;
+  $$("button", bentoDots).forEach((b, j) => b.classList.toggle("active", j === feat));
+  if (!reduceMotion && FEATURED.length > 1) {
+    bentoMain.querySelector(".bm-progress i").addEventListener("animationend", () => renderFeatured(feat + 1));
+  }
+}
+
+bentoDots.innerHTML = FEATURED.map((_, j) => `<button aria-label="Featured project ${j + 1}"></button>`).join("");
+$$("button", bentoDots).forEach((b, j) => b.addEventListener("click", () => renderFeatured(j)));
+bentoMain.addEventListener("click", (e) => {
+  if (!e.target.closest("[data-stop]")) openModal(+bentoMain.dataset.i);
+});
+bentoMain.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") openModal(+bentoMain.dataset.i);
+});
+renderFeatured(0);
+
+$("#bentoSide").innerHTML =
+  OTHERS.map(({ p, i }) => `
+    <article class="tile" data-i="${i}" tabindex="0">
+      <div class="p-thumb">${mediaHTML(p, i, false)}<span class="p-badge">${p.badge}</span></div>
+      <div class="tile-body"><small>${p.metrics[0][0]} · ${p.metrics[0][1]}</small><h3>${p.title}</h3></div>
+    </article>`).join("") +
+  `<a class="tile tile-all" href="#projects"><strong>${PROJECTS.length}</strong><span>View all projects</span><em>→</em></a>`;
+
+$$("#bentoSide .tile[data-i]").forEach((t) => {
+  t.addEventListener("click", () => openModal(+t.dataset.i));
+  t.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") openModal(+t.dataset.i);
+  });
+  if (t.querySelector(".p-video")) {
+    if (canHover) {
+      t.addEventListener("pointerenter", () => playVideo(t, true));
+      t.addEventListener("pointerleave", () => playVideo(t, false));
+    } else {
+      new IntersectionObserver(([en]) => playVideo(t, en.isIntersecting), { threshold: 0.7 }).observe(t);
+    }
+  }
+});
+
 /* ---------- Modal ---------- */
 const modal = $("#modal");
 function openModal(i) {
   const p = PROJECTS[i];
-  $("#mHero").innerHTML = p.video
-    ? `<video src="${p.video}" controls autoplay muted loop playsinline></video>`
-    : thumbSVG(p.chart, i * 97 + 13);
+  // Media: video (kalau ada) lalu semua gambar visualisasi dari Notion
+  const media = [
+    ...(p.video ? [{ type: "video", src: p.video, cap: "Video demo", thumb: p.cover }] : []),
+    ...(p.gallery || []).map(([src, cap]) => ({ type: "img", src, cap, thumb: src })),
+  ];
+  const showMedia = (k) => {
+    const m = media[k];
+    const old = $("#mHero video");
+    if (old) old.pause();
+    $("#mHero").innerHTML = !m
+      ? thumbSVG(p.chart, i * 97 + 13)
+      : m.type === "video"
+        ? `<video src="${m.src}" poster="${p.cover || ""}" controls autoplay muted loop playsinline></video>`
+        : `<img src="${m.src}" alt="${m.cap}">`;
+    $("#mCaption").textContent = m ? m.cap : "";
+    $$("#mGallery button").forEach((b, j) => b.classList.toggle("active", j === k));
+  };
+  $("#mGallery").innerHTML =
+    media.length > 1
+      ? media
+          .map(
+            (m, k) =>
+              `<button type="button" aria-label="${m.cap}">${m.thumb ? `<img src="${m.thumb}" alt="" loading="lazy">` : ""}${m.type === "video" ? "<i>▶</i>" : ""}</button>`,
+          )
+          .join("")
+      : "";
+  $$("#mGallery button").forEach((b, k) => b.addEventListener("click", () => showMedia(k)));
+  showMedia(0);
   $("#mTags").innerHTML = p.tools.map((t) => `<span>${t}</span>`).join("");
   $("#mTitle").textContent = p.title;
   $("#mDesc").textContent = p.desc;
@@ -522,7 +699,7 @@ function openModal(i) {
   $("#mActions").innerHTML = p.links
     .map(
       ([l, h], k) =>
-        `<a href="${h}" class="btn ${k ? "btn-ghost" : ""}" ${h.length > 1 && h.startsWith("#") ? "data-close" : ""}>${l}</a>`,
+        `<a href="${h}" class="btn ${k ? "btn-ghost" : ""}" ${h.startsWith("#") ? "data-close" : 'target="_blank" rel="noopener"'}>${l}</a>`,
     )
     .join("");
   modal.classList.remove("open");
@@ -902,7 +1079,7 @@ $$(".section-head h2, .contact-box h2").forEach((h) => {
 (function parallax() {
   if (reduceMotion) return;
   const layers = $$(".hero-illu .layer");
-  const heroContent = $(".hero-content");
+  const illu = $(".hero-illu");
   const speedEls = $$("[data-speed]");
   let mx = 0,
     my = 0,
@@ -919,13 +1096,15 @@ $$(".section-head h2, .contact-box h2").forEach((h) => {
     ty += (my - ty) * 0.07;
     const y = scrollY,
       vh = innerHeight;
-    if (y < vh * 1.2 && wideHero.matches) {
-      layers.forEach((l) => {
-        const d = +l.dataset.depth;
-        l.style.transform = `translate(${(-tx * d).toFixed(2)}px, ${(-ty * d - y * d * 0.003).toFixed(2)}px)`;
-      });
-      heroContent.style.transform = `translateY(${y * 0.22}px)`;
-      heroContent.style.opacity = Math.max(0, 1 - y / (vh * 0.85));
+    if (illu && wideHero.matches) {
+      const r = illu.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < vh) {
+        const sOff = r.top + r.height / 2 - vh / 2;
+        layers.forEach((l) => {
+          const d = +l.dataset.depth;
+          l.style.transform = `translate(${(-tx * d).toFixed(2)}px, ${(-ty * d + sOff * d * 0.004).toFixed(2)}px)`;
+        });
+      }
     }
     speedEls.forEach((el) => {
       const r = el.parentElement.getBoundingClientRect();
