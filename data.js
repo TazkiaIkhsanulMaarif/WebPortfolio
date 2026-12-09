@@ -1,0 +1,284 @@
+/* =========================================================
+   DATA PORTFOLIO — edit di sini saja.
+   PROJECTS: urutan = terbaru di atas. 3 pertama tampil sebagai
+   "Latest work" di halaman depan, sisanya di daftar "More projects".
+   CERTS: ganti url/gambar dengan sertifikat asli Anda.
+   ========================================================= */
+
+const PROJECTS = [
+  {
+    title: "NusaOps — Banking Operations Simulation",
+    featured: 1, // tampil di etalase atas (urutan 1, 2, 3)
+    desc: "A strategy-game-inspired banking operations simulation that integrates publicly available financial KPIs, regional analytics, machine learning models, and operational scenarios into an interactive visualization environment featuring an Indonesian choropleth map and a 3D subdistrict-level world.",
+    cats: ["dashboard", "python", "ml"],
+    badge: "Interactive Analytics",
+    live: true,
+    chart: "area",
+    video: "videos/nusaops-demo.mp4",
+    cover: "assets/projects/nusaops/poster.webp",
+    gallery: [
+      ["assets/projects/nusaops/dash.webp", "Executive summary — national KPI choropleth of Indonesia"],
+      ["assets/projects/nusaops/world.webp", "3D subdistrict world — BRI Unit & queue simulation"],
+      ["assets/projects/nusaops/market.webp", "Pasar Kepanjen — agent & merchant transactions"],
+      ["assets/projects/nusaops/street.webp", "Mantri credit process — guided 60-second tour"],
+      ["assets/projects/nusaops/intro.webp", "Cinematic intro — from national map to Kec. Kepanjen"],
+    ],
+    tools: [
+      "React",
+      "TypeScript",
+      "Python",
+      "Scikit-learn",
+      "Web Worker",
+      "3D Visualization",
+    ],
+    metrics: [
+      ["54", "National KPIs"],
+      ["4", "ML Models"],
+      ["38", "Provinces"],
+    ],
+    insights: [
+      "The national KPI framework encompasses eight analytical domains, covering Financial Performance, Profitability, Credit & Risk, Digital Banking, Customers, Network, Market, and Fraud.",
+      "The predictive modeling framework comprises four models, including fraud detection (ROC-AUC: 0.888), credit risk assessment (ROC-AUC: 0.894; KS: 0.62), customer churn prediction (ROC-AUC: 0.854), and cross-selling propensity analysis (ROC-AUC: 0.710).",
+      "The analytical framework progresses from descriptive and diagnostic analytics to predictive and prescriptive analytics, through which model-generated insights are translated into operational simulations involving customer queues, agent transactions, Mantri credit processes, agricultural harvests, and fraud scenarios.",
+      "Developed as an independent portfolio project with no affiliation with BRI, the simulation incorporates publicly available financial indicators from BRI and BPS, while customer and transaction records are synthetically generated and predictive models are trained using publicly available datasets.",
+    ],
+    links: [
+      ["Live Demo", "https://nusaops.vercel.app/"],
+      ["Case Study", "https://nusaops.vercel.app/studi-kasus"],
+      ["Video Demo", "videos/nusaops-demo.mp4"],
+    ],
+  },
+  {
+    title: "FMCG Multi-Country Retail Analytics",
+    desc: "An end-to-end retail analytics project involving 1.1 million transactions across multiple countries, through which sales drivers, seasonal patterns, promotional effectiveness, weighted margins, and inventory-related risks are examined using an interactive Power BI dashboard.",
+    cats: ["bi"],
+    badge: "Power BI",
+    chart: "bars",
+    cover: "assets/projects/fmcg/dash1.webp",
+    gallery: [
+      ["assets/projects/fmcg/dash1.webp", "Power BI — Sales & Seasonal Performance"],
+      ["assets/projects/fmcg/dash2.webp", "Power BI — Pricing & Category Snapshot"],
+      ["assets/projects/fmcg/dash3.webp", "Power BI — Supply Chain & Risk Analysis"],
+    ],
+    tools: [
+      "Power BI",
+      "Power Query",
+      "Power Pivot",
+      "DAX",
+      "Excel",
+      "Star Schema",
+    ],
+    metrics: [
+      ["1.1 Million", "Transactions"],
+      ["8", "Countries"],
+      ["65.1 Million", "Units Sold"],
+    ],
+    insights: [
+      "Italy, Spain, and Germany collectively account for more than 70% of total net sales, making them the three largest markets within the analyzed retail dataset.",
+      "Weekend sales are, on average, 19.7% higher than weekday sales, while sales during public holidays increase by approximately 6.8%, suggesting that purchasing behavior varies according to calendar-related factors.",
+      "Promotional activities generate a weighted margin of 25.64%, compared with 40.03% for non-promotional sales, resulting in a 14.39-percentage-point gap that highlights the importance of implementing more targeted discount strategies.",
+      "Inventory analysis identifies several fast-moving SKUs with elevated stockout risks, while supplier risk assessment and lead-time analysis provide additional insights into potential supply chain bottlenecks.",
+    ],
+    links: [
+      [
+        "Dashboard",
+        "https://drive.google.com/file/d/1p0-W1ES3D9s_WGnV0RH0b6GscnJNzzK6/view?usp=sharing",
+      ],
+      [
+        "Case Study",
+        "https://drive.google.com/file/d/1JdOzYIAnLRXpNYDSd2nO24nf3RByvLzh/view?usp=sharing",
+      ],
+      [
+        "Excel Workbook",
+        "https://docs.google.com/spreadsheets/d/1QSlZr4LgK8pi9prHXI1oLI2Vf8y8-bmE/edit?usp=sharing",
+      ],
+      [
+        "Dataset",
+        "https://www.kaggle.com/datasets/robertocarlost/fmcg-multi-country-sales-dataset",
+      ],
+    ],
+  },
+  {
+    title: "Retail Data Warehouse & Sales Forecasting",
+    featured: 2, // tampil di etalase atas (urutan 1, 2, 3)
+    desc: "An end-to-end retail data engineering and analytics pipeline in which a Snowflake-based data warehouse is developed, ETL workflows are orchestrated using Apache Airflow, store-level sales drivers are investigated, and a machine learning model is implemented to forecast demand over a 14-day horizon.",
+    cats: ["bi", "python", "ml"],
+    badge: "Data Engineering & Analytics",
+    chart: "line",
+    cover: "assets/projects/retail/collage.webp",
+    gallery: [
+      ["assets/projects/retail/v7.webp", "Tableau — store KPI summary"],
+      ["assets/projects/retail/v4.webp", "Monthly sales trend"],
+      ["assets/projects/retail/v5.webp", "Sales peak on Mondays — weekday × month heatmap"],
+      ["assets/projects/retail/v1.webp", "What assortment drives sales?"],
+      ["assets/projects/retail/v6.webp", "Sales vs competitor distance"],
+      ["assets/projects/retail/v2.webp", "Sales variability by store type"],
+    ],
+    tools: [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "Apache Airflow",
+      "Tableau",
+      "Random Forest",
+    ],
+    metrics: [
+      ["R² 0.954", "Model Performance"],
+      ["535", "MAE per Store"],
+      ["14 Days", "Forecast Horizon"],
+    ],
+    insights: [
+      "Store Type A contributes approximately 54% of total sales, equivalent to €3.17 billion, whereas Store Type B exhibits greater variation in sales performance across individual stores.",
+      "Promotional activities do not consistently generate higher sales, indicating that the timing and context of promotions may be more influential than their frequency alone.",
+      "Weekly sales fluctuations and seasonal demand patterns are incorporated into the analytical framework to provide additional context for retail demand planning and inventory management.",
+      "The advanced Random Forest model achieves an R² of 0.954, an MAE of 535 per store, and an RMSE of 791 when evaluated against daily sales forecasting data.",
+    ],
+    links: [
+      [
+        "GitHub",
+        "https://github.com/TazkiaIkhsanulMaarif/Retail-Sales-Forecasting-Rossman-Store/tree/main",
+      ],
+      [
+        "Airflow DAGs",
+        "https://github.com/TazkiaIkhsanulMaarif/Retail-Sales-Forecasting-Rossman-Store/tree/main/dags",
+      ],
+      [
+        "Notebooks",
+        "https://github.com/TazkiaIkhsanulMaarif/Retail-Sales-Forecasting-Rossman-Store/tree/main/notebooks",
+      ],
+      [
+        "Case Study",
+        "https://drive.google.com/file/d/1OWzrj9y55P5Iih_-2_oz5ktzTWJ73Gzf/view?usp=drive_link",
+      ],
+      ["Dataset", "https://www.kaggle.com/c/rossmann-store-sales"],
+    ],
+  },
+  {
+    title: "Cyclistic Membership Conversion Analysis",
+    desc: "A behavioral analytics project analyzing millions of bicycle trips made by casual riders and annual members, with the objective of identifying differences in usage patterns, trip duration, temporal behavior, seasonality, and potential opportunities to improve membership conversion strategies.",
+    cats: ["bi", "python"],
+    badge: "Power BI",
+    chart: "area",
+    cover: "assets/projects/cyclistic/collage.webp",
+    gallery: [
+      ["assets/projects/cyclistic/v1.webp", "When are riders most active throughout the day?"],
+      ["assets/projects/cyclistic/v2.webp", "Who rides longer — casual riders vs members"],
+      ["assets/projects/cyclistic/v3.webp", "Bike type preference by rider type"],
+      ["assets/projects/cyclistic/v4.webp", "Seasonal ride trend by month"],
+      ["assets/projects/cyclistic/v5.webp", "Casual vs member behavior summary"],
+      ["assets/projects/cyclistic/dash.webp", "Power BI report cover"],
+    ],
+    tools: ["Python", "SQL", "BigQuery", "Power BI", "DAX"],
+    metrics: [
+      ["5.6 Million", "Trips Analyzed"],
+      ["54.83%", "Member Rides"],
+      ["26.4 Minutes", "Casual Avg. Ride"],
+    ],
+    insights: [
+      "Annual members account for approximately 54.83% of total recorded trips, while casual riders contribute the remaining share, representing approximately 2.5 million rides within the analyzed dataset.",
+      "Casual riders demonstrate an average trip duration of 26.4 minutes, which is more than twice the average duration recorded for annual members, at 12.9 minutes.",
+      "Casual riding activity exhibits stronger seasonal variation, generally increasing during warmer months and reaching its highest observed level around July.",
+      "Although the analysis identifies behavioral patterns that may inform membership conversion initiatives, actual conversion rates cannot be measured because the dataset does not contain customer-level conversion outcomes.",
+    ],
+    links: [
+      [
+        "Power BI Dashboard",
+        "https://app.powerbi.com/groups/77a98feb-8108-4b8c-b58c-7f92964ddd37/reports/e4c18ac0-042c-463c-ac3a-6336a0e5ca00/f43c76e2f23b21d976f0?experience=power-bi",
+      ],
+      [
+        "Case Study",
+        "https://drive.google.com/file/d/1NGzT_m9FjE2Mxp7oCho6dWnC_3flI47b/view?usp=drive_link",
+      ],
+      [
+        "Kaggle Notebook",
+        "https://www.kaggle.com/code/tazkiaikshanul/cyclistic-bike-share-analysis-2021",
+      ],
+      ["Dataset", "https://divvy-tripdata.s3.amazonaws.com/index.html"],
+    ],
+  },
+  {
+    title: "Macroeconomic & Inflation Analysis",
+    featured: 3, // tampil di etalase atas (urutan 1, 2, 3)
+    desc: "A macroeconomic analytics project that integrates regional banking indicators, including third-party funds (DPK), total credit, and MSME lending, with Consumer Price Index (CPI) data to investigate economic trends, seasonal patterns, regional variations, and potential relationships between financial and macroeconomic indicators.",
+    cats: ["python"],
+    badge: "Economic Analytics",
+    chart: "line",
+    cover: "assets/projects/macro/c138.webp",
+    gallery: [
+      ["assets/projects/macro/c138.webp", "Indexed DPK trend — Sumatra provinces (2020 = 100)"],
+      ["assets/projects/macro/c112.webp", "DPK year-over-year growth by province — Sumatra"],
+      ["assets/projects/macro/c145.webp", "Surabaya CPI decomposition — trend, seasonal, residual"],
+      ["assets/projects/macro/forecast.webp", "Surabaya CPI — 12-month Holt-Winters forecast"],
+      ["assets/projects/macro/c188.webp", "CPI across Java cities (July 2026)"],
+      ["assets/projects/macro/c183.webp", "DPK vs average inflation by province and year"],
+    ],
+    tools: ["Python", "Excel", "Spreadsheet", "Time Series Analysis"],
+    metrics: [
+      ["16", "Provinces"],
+      ["2020–2024", "Banking Data"],
+      ["Jan 2020–Jul 2026", "Monthly CPI"],
+    ],
+    insights: [
+      "The banking dataset covers third-party funds, total outstanding credit, and MSME lending balances recorded in December of each year from 2020 to 2024 across 16 provinces in Java and Sumatra.",
+      "Monthly CPI observations spanning January 2020 to July 2026 are consolidated to facilitate the examination of long-term inflation trends, monthly fluctuations, and recurring seasonal patterns.",
+      "The data preparation pipeline incorporates data cleaning, transformation, pivoting, time-series decomposition, and forecasting techniques to improve analytical consistency and support subsequent investigations.",
+      "The analysis explores the potential relationship between third-party fund growth and inflation while comparing macroeconomic trends across provinces and cities to identify regional differences in economic behavior.",
+    ],
+    links: [
+      [
+        "Notebook",
+        "https://colab.research.google.com/drive/1RpHCBPiDoMyxNyd1axRqE_jrWgN9kPJe?usp=sharing",
+      ],
+      [
+        "Bank Indonesia Data",
+        "https://www.bi.go.id/id/statistik/ekonomi-keuangan/sekda/Default.aspx",
+      ],
+    ],
+  },
+  {
+    title: "Bellabeat Leaf Wellness Analysis",
+    desc: "A consumer wellness analytics project using Fitbit activity data to support Bellabeat Leaf's marketing and product strategy, through which daily activity, sedentary behavior, sleep patterns, weekday variations, and correlations are examined and summarized in an interactive Excel dashboard.",
+    cats: ["bi", "dashboard"],
+    badge: "Excel Analytics",
+    chart: "heat",
+    cover: "assets/projects/bellabeat/cover.webp",
+    gallery: [
+      ["assets/projects/bellabeat/dash.webp", "Excel dashboard — daily activity & sleep summary"],
+      ["assets/projects/bellabeat/x.webp", "Bellabeat Leaf — the product behind the analysis"],
+    ],
+    tools: ["Excel", "Spreadsheet", "Data Cleaning", "Descriptive Statistics"],
+    metrics: [
+      ["33", "Users Analyzed"],
+      ["18", "CSV Files"],
+      ["7,638", "Avg. Daily Steps"],
+    ],
+    insights: [
+      "Users record an average of 7,638 steps per day, which falls below the commonly referenced daily activity target of 8,000–10,000 steps, indicating an opportunity to encourage more consistent physical activity.",
+      "Average sleep duration reaches approximately seven hours, with a sleep efficiency of 91.5%, suggesting that sleep quality is relatively favorable despite the initial assumption that users might experience poor sleep patterns.",
+      "Physical activity peaks on Saturdays, averaging 8,153 steps, whereas Sundays record the lowest average activity level at 6,933 steps, highlighting potential differences in users' weekday and weekend routines.",
+      "Based on the observed behavioral patterns, the recommendations include personalized step-goal reminders, inactivity notifications triggered after 60 minutes, and movement challenges designed to encourage engagement during days when activity levels are relatively low.",
+    ],
+    links: [
+      [
+        "Excel Dashboard",
+        "https://docs.google.com/spreadsheets/d/1levI-4P-6wO4BQdfA7uZCGNAotb3Sysj/edit?usp=sharing",
+      ],
+      [
+        "Case Study",
+        "https://drive.google.com/file/d/1V3SDVTG4xwUdtZvpch2ky7sP4_qprNxZ/view?usp=sharing",
+      ],
+      [
+        "Excel Files",
+        "https://drive.google.com/drive/folders/1YZViib7KXtX9twbR_i_GMAr-b6stCdEd?usp=sharing",
+      ],
+      ["Dataset", "https://www.kaggle.com/datasets/arashnic/fitbit"],
+    ],
+  },
+];
+
+// Sertifikat. img opsional (mis. "assets/certs/google.webp"); kalau kosong, tampil kartu teks.
+const CERTS = [
+  { title: "Google Data Analytics Professional Certificate", issuer: "Google · Coursera", year: "2025", url: "#", img: "" },
+  { title: "Meta Database Engineer / Data Analyst Certificate", issuer: "Meta · Coursera", year: "2025", url: "#", img: "" },
+  { title: "IBM Data Analyst Professional Certificate", issuer: "IBM · Coursera", year: "2025", url: "#", img: "" },
+];
