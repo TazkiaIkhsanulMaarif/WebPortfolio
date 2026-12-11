@@ -276,9 +276,19 @@ const PROJECTS = [
   },
 ];
 
-// Sertifikat. img opsional (mis. "assets/certs/google.webp"); kalau kosong, tampil kartu teks.
+// Sertifikat (sumber: database "Certificate" di halaman Notion portfolio).
+// url = link kredensial; kalau tidak ada, diarahkan ke halaman Notion sertifikatnya.
+// year opsional, img opsional (mis. "assets/certs/google.webp").
 const CERTS = [
-  { title: "Google Data Analytics Professional Certificate", issuer: "Google · Coursera", year: "2025", url: "#", img: "" },
-  { title: "Meta Database Engineer / Data Analyst Certificate", issuer: "Meta · Coursera", year: "2025", url: "#", img: "" },
-  { title: "IBM Data Analyst Professional Certificate", issuer: "IBM · Coursera", year: "2025", url: "#", img: "" },
+  { title: "Google Data Analytics", issuer: "Google · Coursera", url: "https://www.coursera.org/account/accomplishments/specialization/JYSF2Z4FFYPE" },
+  { title: "Google Business Intelligence", issuer: "Google · Coursera", url: "https://www.coursera.org/account/accomplishments/specialization/4I299LIIY4NK" },
+  { title: "Meta Data Analyst", issuer: "Meta · Coursera", url: "https://www.coursera.org/account/accomplishments/specialization/PBAF1FVJ5EYD" },
+  { title: "IBM Data Analyst", issuer: "IBM · Coursera", url: "https://www.coursera.org/account/accomplishments/professional-cert/certificate/U0GIWTV6FA0D" },
+  { title: "Google IT Support", issuer: "Google", url: "https://app.notion.com/p/Google-IT-Support-3e775cfb5959807884efd6c770f6810d" },
+  { title: "Entity and Sentiment Analysis with the Natural Language API", issuer: "Google Cloud · Coursera", url: "https://www.coursera.org/account/accomplishments/records/5FEN24TZ6QTY" },
+  { title: "SQL (Advanced)", issuer: "Skill certification", url: "https://app.notion.com/p/SQL-Advanced-3c475cfb59598084849beeb0dafcf7ff" },
+  { title: "Problem Solving (Intermediate)", issuer: "Skill certification", url: "https://app.notion.com/p/Problem-Solving-Intermediate-3c475cfb59598083935fd775540110f1" },
+  { title: "Laboratory Assistant", issuer: "UIN Maulana Malik Ibrahim Malang", url: "https://app.notion.com/p/Laboratory-Assistant-3c475cfb5959808e8cfbd2b2f21372d1" },
+  { title: "National Information Technology Competition #12", issuer: "Competition", url: "https://app.notion.com/p/National-Information-Technology-Competition-12-3c475cfb595980138607cddaeb14f036" },
+  { title: "TOEFL Predict", issuer: "English proficiency", url: "https://app.notion.com/p/TOEFL-Predict-3e775cfb595980c58c1fc74313d54142" },
 ];
