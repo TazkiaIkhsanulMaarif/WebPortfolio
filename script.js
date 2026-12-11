@@ -45,7 +45,7 @@ $("#bars").innerHTML = tools.slice(0, 10).map(([t, n], k) => `
 $("#certGrid").innerHTML = CERTS.map((c, k) => `
   <a class="cert" href="${c.url}"${ext(c.url)} style="--i:${k}">
     ${c.img ? `<div class="cert-img"><img src="${c.img}" alt="${esc(c.title)}" loading="lazy" /></div>` : `<div class="cert-badge">${esc(c.issuer[0])}</div>`}
-    <span class="tag">${esc(c.issuer)} · ${esc(c.year)}</span><h3>${esc(c.title)}</h3><span class="arrow">↗</span>
+    <span class="tag">${esc(c.issuer)}${c.year ? " · " + esc(c.year) : ""}</span><h3>${esc(c.title)}</h3><span class="arrow">↗</span>
   </a>`).join("");
 
 $("#year").textContent = new Date().getFullYear();
