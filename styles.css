@@ -108,16 +108,17 @@ h1, h2, h3, h4 { font-family: var(--head); color: var(--ink); line-height: 1.1; 
   z-index: calc(10 - var(--p)); transition: transform 0.9s var(--ease), opacity 0.9s; }
 .s-card.out { animation: deal 0.9s var(--ease); }
 @keyframes deal { 45% { transform: translate(60%, -30px) rotate(8deg); opacity: 0; } }
-.s-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; }
+.s-card { padding: 8px; }
+.s-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; }
 .s-card .tag { display: block; margin-top: 12px; font: 11px var(--mono); color: var(--amber); }
 .s-card h3 { font-size: 18px; margin-top: 4px; }
 
 /* ---------- 01 projects showreel ---------- */
 .work { display: grid; grid-template-columns: 1.4fr 1fr; grid-template-rows: minmax(0, 1fr) auto; gap: 30px 52px; height: min(72vh, 640px); }
 .w-media { position: relative; overflow: hidden; border-radius: 16px; border: 1px solid var(--line-2); background: #0d1218; cursor: pointer; box-shadow: 0 40px 100px -40px rgba(61, 220, 151, 0.25); }
-.w-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.1s ease; }
+.w-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #070a0e; opacity: 0; transition: opacity 1.1s ease; }
 .w-media img.on { opacity: 1; animation: kb 9s linear forwards; }
-@keyframes kb { from { transform: scale(1.18) translate(2%, 1.5%); } to { transform: scale(1.02) translate(-1.5%, -1%); } }
+@keyframes kb { from { transform: scale(1.06); } to { transform: scale(1); } } /* gentle: slides carry text */
 .scan { position: absolute; left: 0; right: 0; top: 0; height: 30%; z-index: 2; pointer-events: none; background: linear-gradient(transparent, rgba(61, 220, 151, 0.14) 92%, rgba(61, 220, 151, 0.7) 100%); animation: scan 3.2s ease-in-out infinite; mix-blend-mode: screen; }
 @keyframes scan { 0% { transform: translateY(-100%); } 100% { transform: translateY(340%); } }
 .w-media::after { content: ""; position: absolute; inset: 14px; z-index: 2; pointer-events: none; background:
@@ -131,7 +132,8 @@ h1, h2, h3, h4 { font-family: var(--head); color: var(--ink); line-height: 1.1; 
 .w-idx b { color: var(--signal); font-weight: 500; font-size: 40px; letter-spacing: -0.04em; line-height: 1; }
 .w-info .tag { margin-top: 18px; font: 12px var(--mono); color: var(--amber); }
 .w-info h2 { font-size: clamp(26px, 2.8vw, 38px); margin: 8px 0 14px; }
-.w-info p { font-size: 15px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.w-info .hook { margin: -2px 0 14px; padding-left: 14px; border-left: 3px solid var(--signal); color: var(--ink); font-size: 16.5px; line-height: 1.5; }
+.w-info .desc { font-size: 14.5px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .kpis { display: flex; margin: 22px 0 18px; border: 1px solid var(--line); border-radius: 10px; background: rgba(7, 10, 14, 0.5); }
 .kpis div { flex: 1; padding: 10px 14px; }
 .kpis div + div { border-left: 1px solid var(--line); }
@@ -210,7 +212,7 @@ h1, h2, h3, h4 { font-family: var(--head); color: var(--ink); line-height: 1.1; 
 .m-hero { border-radius: 10px; overflow: hidden; background: #fff; }
 .m-hero img, .m-hero video { width: 100%; max-height: 480px; object-fit: contain; background: #fff; }
 .m-gallery { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0 2px; }
-.m-gallery button { flex: 0 0 110px; aspect-ratio: 16 / 10; border: 1px solid var(--line-2); border-radius: 6px; overflow: hidden; background: #fff; }
+.m-gallery button { flex: 0 0 160px; aspect-ratio: 16 / 10; border: 1px solid var(--line-2); border-radius: 6px; overflow: hidden; background: #070a0e; }
 .m-gallery img { width: 100%; height: 100%; object-fit: cover; }
 .m-content { padding: 22px 12px 8px; }
 .m-content h3 { font-size: 28px; margin: 8px 0 12px; }
@@ -235,6 +237,7 @@ h1, h2, h3, h4 { font-family: var(--head); color: var(--ink); line-height: 1.1; 
   .depth { display: none; }
 }
 @media (max-width: 640px) {
+  .w-cap { display: none; } /* slides carry their own caption */
   .hud-top { padding: 16px 5vw; }
   .scene-nav button:not(.on) { display: none; }
   .scene { padding: 80px 5vw 70px; }

@@ -7,6 +7,8 @@ const pad = (n) => String(n).padStart(2, "0");
 const tagOf = (p) => p.badge || (p.tools || [])[0] || "Project";
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const N = PROJECTS.length;
+// showreel frames: the tidy preview board, then the first gallery charts (tools/tidy_images.py)
+const picsOf = (p) => [[p.cover, p.title], ...(p.gallery || []).filter(([src]) => src !== p.cover)].slice(0, 4);
 
 /* ---------- derived numbers (all real, from data.js) ---------- */
 const toolCount = {};
@@ -35,7 +37,7 @@ $("#stats").innerHTML = [
 
 $("#stack").innerHTML = PROJECTS.slice(0, 3).map((p, i) => `
   <article class="s-card" data-reel="${i}" style="--p:${i}">
-    <img src="${p.cover}" alt="" /><span class="tag">${pad(i + 1)} · ${esc(tagOf(p))}</span><h3>${esc(p.title)}</h3>
+    <img src="${p.cover}" alt="${esc(p.title)} — ${esc(p.hook || "")}" />
   </article>`).join("");
 
 const max = tools[0][1];
@@ -126,15 +128,15 @@ function stackStart() {
 }
 
 /* ---------- projects: auto-playing showreel ---------- */
-const DUR = 8000;
+const SLIDE = 4500; // ms each insight slide stays up — long enough to read
+const durOf = (p) => SLIDE * picsOf(p).length;
 const reel = { i: 0, t: null, pic: null };
-$("#wBar").innerHTML = PROJECTS.map((p, i) => `<button class="seg" data-seg="${i}" style="--dur:${DUR}ms"><i></i><span>${pad(i + 1)} ${esc(p.title)}</span></button>`).join("");
+$("#wBar").innerHTML = PROJECTS.map((p, i) => `<button class="seg" data-seg="${i}" style="--dur:${durOf(p)}ms"><i></i><span>${pad(i + 1)} ${esc(p.title)}</span></button>`).join("");
 
 function reelShow(i) {
   reel.i = (i + N) % N;
   const p = PROJECTS[reel.i], media = $("#wMedia");
-  // media: cover + gallery frames cross-fading with a slow Ken Burns drift
-  const pics = [[p.cover, p.title], ...(p.gallery || [])].slice(0, 3);
+  const pics = picsOf(p);
   let k = 0;
   const put = () => {
     $$("img", media).forEach((im) => { im.classList.remove("on"); setTimeout(() => im.remove(), 1200); });
@@ -146,7 +148,7 @@ function reelShow(i) {
     k++;
   };
   clearInterval(reel.pic); put();
-  if (pics.length > 1) reel.pic = setInterval(put, DUR / pics.length);
+  if (pics.length > 1) reel.pic = setInterval(put, SLIDE);
 
   // info panel re-renders so every line animates in again
   const metrics = (p.metrics || []).slice(0, 3);
@@ -154,7 +156,8 @@ function reelShow(i) {
     <div class="w-idx"><b>${pad(reel.i + 1)}</b><span>/ ${pad(N)} · project_highlights</span></div>
     <span class="tag">${esc(tagOf(p))}</span>
     <h2>${esc(p.title)}</h2>
-    <p>${esc(p.desc)}</p>
+    ${p.hook ? `<p class="hook">${esc(p.hook)}</p>` : ""}
+    <p class="desc">${esc(p.desc)}</p>
     ${metrics.length ? `<div class="kpis">${metrics.map(([v, l]) => `<div><strong data-v="${esc(v)}">${esc(v)}</strong><span>${esc(l)}</span></div>`).join("")}</div>` : ""}
     <div class="chips">${(p.tools || []).slice(0, 5).map((t) => `<span>${esc(t)}</span>`).join("")}</div>
     <button class="open" data-i="${reel.i}">open case study ↗</button>`;
@@ -171,7 +174,7 @@ function reelShow(i) {
   seg.classList.add("cur");
 
   clearTimeout(reel.t);
-  if (!reduce) reel.t = setTimeout(() => reelShow(reel.i + 1), DUR);
+  if (!reduce) reel.t = setTimeout(() => reelShow(reel.i + 1), durOf(p));
 }
 function reelStop() { clearTimeout(reel.t); clearInterval(reel.pic); }
 
