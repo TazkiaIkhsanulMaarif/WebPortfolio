@@ -8,6 +8,7 @@
 const PROJECTS = [
   {
     title: "NusaOps — Banking Operations Simulation",
+    hook: "4 ML models turn 54 national KPIs into live operational decisions", // satu kalimat hasil — tampil di showreel
     featured: 1, // tampil di etalase atas (urutan 1, 2, 3)
     desc: "A strategy-game-inspired banking operations simulation that integrates publicly available financial KPIs, regional analytics, machine learning models, and operational scenarios into an interactive visualization environment featuring an Indonesian choropleth map and a 3D subdistrict-level world.",
     cats: ["dashboard", "python", "ml"],
@@ -15,7 +16,7 @@ const PROJECTS = [
     live: true,
     chart: "area",
     video: "videos/nusaops-demo.mp4",
-    cover: "assets/projects/nusaops/poster.webp",
+    cover: "assets/projects/nusaops/dash.webp",
     gallery: [
       ["assets/projects/nusaops/dash.webp", "Executive summary — national KPI choropleth of Indonesia"],
       ["assets/projects/nusaops/world.webp", "3D subdistrict world — BRI Unit & queue simulation"],
@@ -50,15 +51,16 @@ const PROJECTS = [
   },
   {
     title: "FMCG Multi-Country Retail Analytics",
+    hook: "3 markets drive 70%+ of net sales — and promos cut margin by 14.4 pts", // satu kalimat hasil — tampil di showreel
     desc: "An end-to-end retail analytics project involving 1.1 million transactions across multiple countries, through which sales drivers, seasonal patterns, promotional effectiveness, weighted margins, and inventory-related risks are examined using an interactive Power BI dashboard.",
     cats: ["bi"],
     badge: "Power BI",
     chart: "bars",
-    cover: "assets/projects/fmcg/dash1.webp",
+    cover: "assets/projects/fmcg/preview.webp",
     gallery: [
-      ["assets/projects/fmcg/dash1.webp", "Power BI — Sales & Seasonal Performance"],
-      ["assets/projects/fmcg/dash2.webp", "Power BI — Pricing & Category Snapshot"],
-      ["assets/projects/fmcg/dash3.webp", "Power BI — Supply Chain & Risk Analysis"],
+      ["assets/projects/fmcg/g-1.webp", "Power BI: Sales & Seasonal Performance"],
+      ["assets/projects/fmcg/g-2.webp", "Power BI: Pricing & Category Deep Dive"],
+      ["assets/projects/fmcg/g-3.webp", "Power BI: Supply Chain & Risk Analysis"],
     ],
     tools: [
       "Power BI",
@@ -100,19 +102,20 @@ const PROJECTS = [
   },
   {
     title: "Retail Data Warehouse & Sales Forecasting",
+    hook: "An end-to-end pipeline that forecasts daily store sales with R² 0.954", // satu kalimat hasil — tampil di showreel
     featured: 2, // tampil di etalase atas (urutan 1, 2, 3)
     desc: "An end-to-end retail data engineering and analytics pipeline in which a Snowflake-based data warehouse is developed, ETL workflows are orchestrated using Apache Airflow, store-level sales drivers are investigated, and a machine learning model is implemented to forecast demand over a 14-day horizon.",
     cats: ["bi", "python", "ml"],
     badge: "Data Engineering & Analytics",
     chart: "line",
-    cover: "assets/projects/retail/collage.webp",
+    cover: "assets/projects/retail/preview.webp",
     gallery: [
-      ["assets/projects/retail/v7.webp", "Tableau — store KPI summary"],
-      ["assets/projects/retail/v4.webp", "Monthly sales trend"],
-      ["assets/projects/retail/v5.webp", "Sales peak on Mondays — weekday × month heatmap"],
-      ["assets/projects/retail/v1.webp", "What assortment drives sales?"],
-      ["assets/projects/retail/v6.webp", "Sales vs competitor distance"],
-      ["assets/projects/retail/v2.webp", "Sales variability by store type"],
+      ["assets/projects/retail/g-1.webp", "Tableau KPI summary: MAE 535, RMSE 791, R² 95.4%"],
+      ["assets/projects/retail/g-2.webp", "Monthly sales trend, promo vs non-promo"],
+      ["assets/projects/retail/g-3.webp", "Sales peak on Mondays (weekday × month heatmap)"],
+      ["assets/projects/retail/g-4.webp", "Which assortment drives sales"],
+      ["assets/projects/retail/g-5.webp", "Sales variability by store type"],
+      ["assets/projects/retail/g-6.webp", "Sales vs competitor distance"],
     ],
     tools: [
       "Python",
@@ -155,18 +158,18 @@ const PROJECTS = [
   },
   {
     title: "Cyclistic Membership Conversion Analysis",
+    hook: "Casual riders ride 2× longer than members across 5.6M trips", // satu kalimat hasil — tampil di showreel
     desc: "A behavioral analytics project analyzing millions of bicycle trips made by casual riders and annual members, with the objective of identifying differences in usage patterns, trip duration, temporal behavior, seasonality, and potential opportunities to improve membership conversion strategies.",
     cats: ["bi", "python"],
     badge: "Power BI",
     chart: "area",
-    cover: "assets/projects/cyclistic/collage.webp",
+    cover: "assets/projects/cyclistic/preview.webp",
     gallery: [
-      ["assets/projects/cyclistic/v1.webp", "When are riders most active throughout the day?"],
-      ["assets/projects/cyclistic/v2.webp", "Who rides longer — casual riders vs members"],
-      ["assets/projects/cyclistic/v3.webp", "Bike type preference by rider type"],
-      ["assets/projects/cyclistic/v4.webp", "Seasonal ride trend by month"],
-      ["assets/projects/cyclistic/v5.webp", "Casual vs member behavior summary"],
-      ["assets/projects/cyclistic/dash.webp", "Power BI report cover"],
+      ["assets/projects/cyclistic/g-1.webp", "Who rides longer: casual riders vs members"],
+      ["assets/projects/cyclistic/g-2.webp", "When riders are most active through the day"],
+      ["assets/projects/cyclistic/g-3.webp", "Seasonal ride trend by month"],
+      ["assets/projects/cyclistic/g-4.webp", "Bike type preference by rider type"],
+      ["assets/projects/cyclistic/g-5.webp", "Casual vs member behavior summary"],
     ],
     tools: ["Python", "SQL", "BigQuery", "Power BI", "DAX"],
     metrics: [
@@ -198,19 +201,20 @@ const PROJECTS = [
   },
   {
     title: "Macroeconomic & Inflation Analysis",
+    hook: "6+ years of CPI and banking data compared across 16 provinces", // satu kalimat hasil — tampil di showreel
     featured: 3, // tampil di etalase atas (urutan 1, 2, 3)
     desc: "A macroeconomic analytics project that integrates regional banking indicators, including third-party funds (DPK), total credit, and MSME lending, with Consumer Price Index (CPI) data to investigate economic trends, seasonal patterns, regional variations, and potential relationships between financial and macroeconomic indicators.",
     cats: ["python"],
     badge: "Economic Analytics",
     chart: "line",
-    cover: "assets/projects/macro/c138.webp",
+    cover: "assets/projects/macro/preview.webp",
     gallery: [
-      ["assets/projects/macro/c138.webp", "Indexed DPK trend — Sumatra provinces (2020 = 100)"],
-      ["assets/projects/macro/c112.webp", "DPK year-over-year growth by province — Sumatra"],
-      ["assets/projects/macro/c145.webp", "Surabaya CPI decomposition — trend, seasonal, residual"],
-      ["assets/projects/macro/forecast.webp", "Surabaya CPI — 12-month Holt-Winters forecast"],
-      ["assets/projects/macro/c188.webp", "CPI across Java cities (July 2026)"],
-      ["assets/projects/macro/c183.webp", "DPK vs average inflation by province and year"],
+      ["assets/projects/macro/g-1.webp", "Indexed DPK trend, Sumatra provinces (2020 = 100)"],
+      ["assets/projects/macro/g-2.webp", "DPK year-over-year growth by province, Sumatra"],
+      ["assets/projects/macro/g-3.webp", "Surabaya CPI decomposition: trend, seasonal, residual"],
+      ["assets/projects/macro/g-4.webp", "Surabaya CPI, 12-month Holt-Winters forecast"],
+      ["assets/projects/macro/g-5.webp", "CPI across Java cities (July 2026)"],
+      ["assets/projects/macro/g-6.webp", "DPK vs average inflation by province and year"],
     ],
     tools: ["Python", "Excel", "Spreadsheet", "Time Series Analysis"],
     metrics: [
@@ -237,14 +241,15 @@ const PROJECTS = [
   },
   {
     title: "Bellabeat Leaf Wellness Analysis",
+    hook: "Users average 7,638 steps — below the 8k target, turned into 3 product ideas", // satu kalimat hasil — tampil di showreel
     desc: "A consumer wellness analytics project using Fitbit activity data to support Bellabeat Leaf's marketing and product strategy, through which daily activity, sedentary behavior, sleep patterns, weekday variations, and correlations are examined and summarized in an interactive Excel dashboard.",
     cats: ["bi", "dashboard"],
     badge: "Excel Analytics",
     chart: "heat",
-    cover: "assets/projects/bellabeat/cover.webp",
+    cover: "assets/projects/bellabeat/preview.webp",
     gallery: [
-      ["assets/projects/bellabeat/dash.webp", "Excel dashboard — daily activity & sleep summary"],
-      ["assets/projects/bellabeat/x.webp", "Bellabeat Leaf — the product behind the analysis"],
+      ["assets/projects/bellabeat/g-1.webp", "Excel dashboard: daily activity & sleep KPIs"],
+      ["assets/projects/bellabeat/g-2.webp", "Bellabeat Leaf, the product behind the analysis"],
     ],
     tools: ["Excel", "Spreadsheet", "Data Cleaning", "Descriptive Statistics"],
     metrics: [
