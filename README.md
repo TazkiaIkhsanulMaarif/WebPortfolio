@@ -2,7 +2,7 @@
 
 Interactive portfolio site showcasing my data, BI and risk-analytics projects, with dashboards, key metrics and business insights for each case study.
 
-**🔗 Live site:** https://tazkiaikhsanulmaarif.github.io/WebPortfolio/
+**🔗 Live site:** https://tazkiaportfolio.vercel.app/
 
 ## Projects featured
 
