@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- Link preview card (1200x630). Rebuild from the project root:
+     chrome --headless=new --hide-scrollbars --window-size=1300,800 --virtual-time-budget=6000 --allow-file-access-from-files --screenshot=assets/og.png tools/og.html, then crop to 1200x630 and save as assets/og.jpg -->
+<html lang="en"><meta charset="utf-8" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet" />
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;overflow:hidden;position:relative;background:#070a0e;color:#a3afbf;font:400 25px/1.45 Inter,sans-serif}
+.glow{position:absolute;inset:0;background:radial-gradient(700px 480px at 82% 45%,rgba(61,220,151,.20),transparent 70%)}
+.shots img{position:absolute;width:660px;aspect-ratio:16/10;object-fit:cover;border-radius:16px;border:1px solid rgba(148,163,184,.35);box-shadow:0 30px 70px rgba(0,0,0,.65)}
+.shots .c{left:740px;top:-190px;opacity:.75}
+.shots .b{left:720px;top:408px;opacity:.9}
+.shots .a{left:610px;top:112px;width:640px;aspect-ratio:16/9;object-position:50% 100%;filter:brightness(1.45) contrast(1.05)}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,#070a0e 44%,rgba(7,10,14,.88) 53%,rgba(7,10,14,0) 72%)}
+.t{position:absolute;left:64px;top:0;height:630px;width:600px;display:flex;flex-direction:column;justify-content:center}
+.k{font:500 21px 'JetBrains Mono',monospace;color:#3ddc97;letter-spacing:.04em}
+h1{font:700 66px/1.04 'Space Grotesk',sans-serif;color:#eaf0f6;letter-spacing:-.03em;margin:18px 0 20px}
+p{max-width:510px}
+.chips{display:flex;gap:10px;margin-top:28px}
+.chips span{padding:7px 15px;border-radius:999px;font:600 19px Inter;color:#eaf0f6;border:1px solid rgba(148,163,184,.4);background:#10161e}
+.chips span:first-child{background:#3ddc97;border-color:#3ddc97;color:#04130b}
+.u{margin-top:44px;font-size:20px}.u b{color:#eaf0f6;font-weight:600}
+</style>
+<body><div class="glow"></div>
+<div class="shots"><img class="c" src="../assets/projects/fmcg/preview.webp"><img class="b" src="../assets/projects/nusaops/dash.webp"><img class="a" src="../assets/projects/paketku/world.webp"></div>
+<div class="shade"></div>
+<div class="t"><div class="k">DATA ANALYST PORTFOLIO</div>
+<h1>Moh. Tazkia Ikhsanul Ma'arif</h1>
+<p>Dashboards, forecasting and machine learning that turn raw data into decisions.</p>
+<div class="chips"><span>7 projects</span><span>Power BI</span><span>SQL</span><span>Python</span></div>
+<div class="u">tazkiaportfolio.vercel.app</div></div>
+</body></html>
