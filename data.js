@@ -7,6 +7,50 @@
 
 const PROJECTS = [
   {
+    title: "Paketku di Mana? — Courier Peak-Season Analytics",
+    hook: "Holiday-aware forecasting cuts 2026 test error to 7.5%, against 27.0% for a seasonal naive baseline", // satu kalimat hasil — tampil di showreel
+    desc: "A peak-season capacity and customer experience study of five Indonesian couriers (2022–2026), built from Google Trends, Google Play reviews, BPS air cargo statistics and official company reports, and presented as a 3D strategy-game-style web dashboard, a Power BI report and a one-page summary.",
+    cats: ["dashboard", "bi", "python", "ml"],
+    badge: "Demand & Logistics Analytics",
+    live: true,
+    chart: "line",
+    cover: "assets/projects/paketku/world.webp",
+    gallery: [
+      ["assets/projects/paketku/world.webp", "3D courier network: sorting hub, truck depot, counters and customers"],
+      ["assets/projects/paketku/radar.webp", "Demand planning: 2026 Eid peak forecast made 8 weeks ahead"],
+      ["assets/projects/paketku/logistics.webp", "Operations: capacity buffer simulation"],
+      ["assets/projects/paketku/cx.webp", "Customer experience: complaint share by delivery stage"],
+      ["assets/projects/paketku/cost.webp", "Operations: cost curve by capacity buffer"],
+      ["assets/projects/paketku/intel.webp", "Data: pre-registered hypotheses and source reliability"],
+      ["assets/projects/paketku/powerbi.webp", "Power BI version: executive summary page"],
+    ],
+    tools: [
+      "Python",
+      "Power BI",
+      "DAX",
+      "Time Series Analysis",
+      "Next.js",
+      "3D Visualization",
+    ],
+    metrics: [
+      ["7.5%", "Test WAPE, 2026"],
+      ["32,909", "Reviews Collected"],
+      ["5", "Couriers"],
+    ],
+    insights: [
+      "A regression model with holiday variables reaches a WAPE of 7.5% on 2026 test data at a 5–8 week horizon, compared with 27.0% for the seasonal naive baseline (13.6% against 45.2% in the 2024–2025 backtest). In the backtest Eid weeks it does not yet outperform a level-only model (24.2% against 21.4%).",
+      "A 5% capacity buffer selected from the backtest lowers simulated cost by 40% on 2026 data relative to the naive plan, assuming a shortage costs five times as much as idle capacity. Costs are expressed in search-index points, not in rupiah or parcels.",
+      "Last mile holds the largest share of stage-specific complaints (35.0%), ahead of app and customer service (27.1%), but the confidence intervals overlap, so the difference is not significant. Labels come from LLM annotation of 300 reviews and have not been validated by human annotators.",
+      "Four hypotheses and their criteria were set before the analysis; two were supported, and the two that failed are reported alongside them. The review data also revealed 11 months of rating anomalies for one courier.",
+    ],
+    links: [
+      ["Live Dashboard", "https://paketku-delta.vercel.app/"],
+      ["Power BI Version", "https://paketku-delta.vercel.app/powerbi"],
+      ["One-Page Report", "https://paketku-delta.vercel.app/laporan_1_halaman.pdf"],
+      ["GitHub", "https://github.com/TazkiaIkhsanulMaarif/Paketku"],
+    ],
+  },
+  {
     title: "NusaOps — Banking Operations Simulation",
     hook: "4 ML models turn 54 national KPIs into live operational decisions", // satu kalimat hasil — tampil di showreel
     featured: 1, // tampil di etalase atas (urutan 1, 2, 3)
