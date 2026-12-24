@@ -7,6 +7,52 @@
 
 const PROJECTS = [
   {
+    title: "Kasir Masih Nyala? — SaaS Retention Analytics",
+    hook: "A 3,000-merchant experiment shows every retention offer costs more than it saves", // satu kalimat hasil — tampil di showreel
+    desc: "An end-to-end retention case study for a fictional point-of-sale SaaS, built on simulated data. Raw subscription, payment and usage records are modeled in PostgreSQL and dbt, tested, analyzed in Python, and turned into a budget decision, a Metabase dashboard and an interactive 3D city.",
+    cats: ["dashboard", "bi", "python", "ml"],
+    badge: "Product & Revenue Analytics",
+    live: true,
+    chart: "bars",
+    cover: "assets/projects/kasir/revenue.webp",
+    gallery: [
+      ["assets/projects/kasir/revenue.webp", "Revenue: MRR grows, but churn cancels 75% of new-merchant MRR"],
+      ["assets/projects/kasir/retention.webp", "Retention: churn peaks in months 2 to 4"],
+      ["assets/projects/kasir/risk.webp", "Risk: the model against a simple rule and random picks"],
+      ["assets/projects/kasir/experiment.webp", "Experiment: cost against value for each action"],
+      ["assets/projects/kasir/metabase.webp", "Metabase: MRR movements dashboard"],
+      ["assets/projects/kasir/shop.webp", "3D city: one block of shops up close"],
+      ["assets/projects/kasir/night.webp", "3D city at night: lit shops are still active"],
+    ],
+    tools: [
+      "SQL",
+      "PostgreSQL",
+      "dbt",
+      "Python",
+      "Metabase",
+      "A/B Testing",
+      "Next.js",
+      "3D Visualization",
+    ],
+    metrics: [
+      ["12,000", "Simulated Merchants"],
+      ["3,000", "Experiment Participants"],
+      ["52", "dbt Tests"],
+    ],
+    insights: [
+      "MRR grew 15% in six months, but merchants active at the start kept only 78% of their revenue. New merchants were covering the losses of the existing base.",
+      "Monthly churn averages 7.9% in months 2 to 4, compared with 5.2% in months 5 to 12. Merchants who had not finished setup by day 14 churned at 1.58 times the rate (95% interval 1.45 to 1.71), which is an association and not proof of cause.",
+      "Calls, training and discounts were tested on 3,000 randomly assigned merchants, and none showed a proven drop in churn. All four strategies that spent money lost between Rp1.1 million and Rp12.0 million of a Rp15 million budget, so the recommendation is not to run the campaign.",
+      "Of the 600 merchants the risk model flags each month, 28.1% actually leave, compared with 21.3% for a simple usage rule and 14.7% at random. For a short list of about 60 merchants, the model is not proven better than the rule.",
+      "The company is fictional and all data is simulated. Metric definitions and hypothesis criteria were written before the data was generated; of five hypotheses, three were supported, one was not and one was inconclusive.",
+    ],
+    links: [
+      ["Live Demo", "https://kasirmasihnyala.vercel.app/"],
+      ["Case Study", "https://kasirmasihnyala.vercel.app/studi/"],
+      ["GitHub", "https://github.com/TazkiaIkhsanulMaarif/kasirmasihnyala"],
+    ],
+  },
+  {
     title: "Paketku di Mana? — Courier Peak-Season Analytics",
     hook: "Holiday-aware forecasting cuts 2026 test error to 7.5%, against 27.0% for a seasonal naive baseline", // satu kalimat hasil — tampil di showreel
     desc: "A peak-season capacity and customer experience study of five Indonesian couriers (2022–2026), built from Google Trends, Google Play reviews, BPS air cargo statistics and official company reports, and presented as a 3D strategy-game-style web dashboard, a Power BI report and a one-page summary.",
